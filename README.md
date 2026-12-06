@@ -1609,6 +1609,7 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 - [Universal Android Debloater Next Generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) - Cross-platform GUI written in Rust using ADB to debloat non-rooted android devices. ![open][open.svg]
 - [WinCompose](http://wincompose.info/) - A compose key for Windows. [![repo][repo.svg]](https://github.com/samhocevar/wincompose)
 - [X-Mouse Controls](https://joelpurra.com/projects/X-Mouse_Controls/) - Windows utility to enable or disable active window tracking, raising and also the delay in milliseconds. [![repo][repo.svg]](https://github.com/joelpurra/xmouse-controls) ![open][open.svg]
+- [Lidless](https://github.com/Yang-YTY123/screen-off-keep-awake) - Really powers off the laptop's internal display while the machine keeps running at full speed, so long jobs are not interrupted; any key wakes it and it never locks the screen. [![repo][repo.svg]](https://github.com/Yang-YTY123/screen-off-keep-awake) ![open][open.svg]
 
 ## Video
 
