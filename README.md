@@ -1684,6 +1684,7 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 
 ### Watch Videos Together
 
+- [isLiberty](https://isliberty.org/) - Watch YouTube, VK Video, Rutube or live TV with friends in sync in the browser, with a room chat. No sign-up.
 - ❤️ [Metastream](https://getmetastream.com/) - Watch streaming media with friends. [![repo][repo.svg]](https://github.com/samuelmaddock/metastream)
 - [OpenTogetherTube](https://opentogethertube.com/) - The easy way to watch videos with your friends. [![repo][repo.svg]](https://github.com/dyc3/opentogethertube) ![open][open.svg]
 - ❤️ [Syncplay](https://syncplay.pl/) - Syncplay synchronises the position and play state of multiple media players so that the viewers can watch the same thing at the same time. [![repo][repo.svg]](https://github.com/Syncplay/syncplay) ![open][open.svg]
