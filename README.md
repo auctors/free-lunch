@@ -1297,6 +1297,7 @@
 
 ### Others
 
+- [F*ck Data Brokers](https://databrokers.dev/) - Free, MIT-licensed local Python tool that prepares data-broker removal requests through your own mailbox; it does not search broker sites or prove deletion. The site also offers an optional paid managed service. [![repo][repo.svg]](https://github.com/gary23w/f-ck_data_brokers) ![open][open.svg]
 - [Blacklight](https://themarkup.org/blacklight) - A Real-Time Website Privacy Inspector.
 - [Image Scrubber](https://everestpipkin.github.io/image-scrubber/) - This is a tool for anonymizing photographs taken at protests. [![repo][repo.svg]](https://github.com/everestpipkin/image-scrubber)
 
