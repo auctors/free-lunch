@@ -1442,6 +1442,7 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 
 - [KIT Scenarist](https://kitscenarist.ru/en/) - Simple and powerful application for writing screenplays. [![repo][repo.svg]](https://github.com/dimkanovikov/KITScenarist) ![open][open.svg]
 - [Manuskript](http://www.theologeek.ch/manuskript) - A open-source tool for writers. [![repo][repo.svg]](https://github.com/olivierkes/manuskript) ![open][open.svg]
+- [Pagekin](https://www.orz.md/en/ai-novel-writer/) - Desktop novel editor for planning chapters, tracking character changes and comparing revisions. [![repo][repo.svg]](https://github.com/EthanYoQ/Pagekin) ![open][open.svg]
 - [Writing Tools](https://github.com/theJayTea/WritingTools) - Writing Tools is an Apple Intelligence-inspired application for Windows, Linux, and macOS that supercharges your writing with an AI LLM (cloud-based or local).
 - [bibisco](https://bibisco.com/) - An open source application for writing novels. [![repo][repo.svg]](https://github.com/andreafeccomandi/bibisco) ![open][open.svg]
 - [ghostwriter](https://github.com/wereturtle/ghostwriter) - A cross-platform, aesthetic, distraction-free Markdown editor. ![open][open.svg]
