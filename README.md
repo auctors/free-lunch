@@ -401,6 +401,7 @@
 ### Volume Control
 
 - ❤️ [EarTrumpet](https://eartrumpet.app/) - A powerful volume control app for Windows. [![repo][repo.svg]](https://github.com/File-New-Project/EarTrumpet) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NBLGGH516XP) ![open][open.svg]
+- [SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute) - Per-app audio routing for Windows with a visual routing canvas and per-route volume limits. [![repo][repo.svg]](https://github.com/kunkunkunQoQ/SonicRoute) ![open][open.svg]
 - [SoundSwitch](https://soundswitch.aaflalo.me/) - SoundSwitch offers you the opportunity to switch your playback and recording devices using simple hotkeys. [![repo][repo.svg]](https://github.com/Belphemur/SoundSwitch) ![open][open.svg]
 - [Volumey](https://github.com/G-Stas/Volumey) - Volume mixer that allows you to set up global hotkeys to control your Windows audio system. [![store][store.svg]](https://apps.microsoft.com/store/detail/9MZCQ03MX0S3) ![open][open.svg]
 - [WinMute](https://github.com/lx-s/WinMute/) - WinMute can automatically mute all sound devices on your PC. ![open][open.svg]
