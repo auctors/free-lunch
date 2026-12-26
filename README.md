@@ -337,6 +337,7 @@
 - [GPT4All](https://nomic.ai/gpt4all) - GPT4All runs large language models (LLMs) privately on everyday desktops & laptops. [![repo][repo.svg]](https://github.com/nomic-ai/gpt4all) ![open][open.svg]
 - [Jan](https://jan.ai/) - An open source alternative to ChatGPT that runs 100% offline on your computer. [![repo][repo.svg]](https://github.com/janhq/jan) ![open][open.svg]
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) - An easy-to-use AI text-generation software for GGML and GGUF models, inspired by the original KoboldAI. ![open][open.svg]
+- [OrbitCore AI](https://orbitcoreai.app/) - AI assistant for Windows 11 that runs on your PC and picks a model for each question. Works offline once the models are downloaded. Beta, closed source.
 - [Stability Matrix](https://lykos.ai/) - Multi-Platform Package Manager for Stable Diffusion. [![repo][repo.svg]](https://github.com/LykosAI/StabilityMatrix) ![open][open.svg]
 
 ## Audio
