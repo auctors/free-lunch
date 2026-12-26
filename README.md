@@ -1035,6 +1035,7 @@
 
 - [Ambie](https://ambieapp.com/) - The best white noise app on Windows. [![repo][repo.svg]](https://github.com/jenius-apps/ambie) [![store][store.svg]](https://apps.microsoft.com/store/detail/9P07XNM5CHP0) ![open][open.svg]
 - [Flexify](https://flexify.presley.nz/) - The fastest Gym Tracking App. [![repo][repo.svg]](https://github.com/brandonp2412/Flexify) ![open][open.svg]
+- [Health Vietnam](https://healthvietnam.com/) - Free, browser-private clinical calculators, health quizzes, medical directory, and Zero-PHI remote MCP endpoint.
 - [UBPM](https://codeberg.org/LazyT/ubpm) - Manage your blood pressure data on Windows/Linux/macOS. ![open][open.svg]
 - [Eyes Guard](https://github.avestura.dev/EyesGuard) - A Windows application for protecting your eyes when you are working with your PC or Laptop. [![repo][repo.svg]](https://github.com/avestura/EyesGuard) ![open][open.svg]
 - [Pomatez](https://zidoro.github.io/pomatez/) - An open-source Pomodoro timer application aimed for simplicity and productivity. [![repo][repo.svg]](https://github.com/zidoro/pomatez/) ![open][open.svg]
