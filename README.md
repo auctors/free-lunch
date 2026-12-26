@@ -705,6 +705,7 @@
 - [Coursera](https://www.coursera.org/) - Free and paid courses on a wide variety of subjects from scholastic to technical and more.
 - [edX](https://www.edx.org/) - Free online courses by Harvard, MIT.
 - [Khan Academy](https://www.khanacademy.org/) - A personalized learning resource for all ages.
+- [Sidechair](https://sidechair.io/courses/) - Free narrated 3D lessons on electricity, circuits and flight, each with a transcript and quick checks.
 
 ### Reference Management
 
