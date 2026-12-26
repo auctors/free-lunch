@@ -28,6 +28,9 @@
 ### 4. Project Status
 
 - **Maintenance Notice**: Keeping this list updated is becoming a challenge due to my limited Windows usage and a busy schedule. The constant influx of "vibe coding" tools makes it even harder; the sheer number of new apps, combined with the security concerns surrounding them, makes collecting and vetting them a much more difficult task. As a result, this may be the last update.
+
+### 5. Contributing & Forking
+
 - **Community Driven**: I started this project to help general users find privacy-conscious software and avoid malware. If you want to keep this list alive or expand it, please feel free to fork the repo!
 - **Contribution Guidelines**: To maintain the quality and focus of this project, please ensure your Pull Request meets the following criteria:
     - **Privacy First**: All suggested software must have a clear and reasonable privacy policy. I prioritize tools that respect user data.
