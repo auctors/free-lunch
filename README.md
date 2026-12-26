@@ -763,6 +763,7 @@
 - ❤️ [Dangerzone](https://dangerzone.rocks/) - Take potentially dangerous PDFs, office documents, or images and convert them to a safe PDF. [![repo][repo.svg]](https://github.com/firstlookmedia/dangerzone) ![open][open.svg]
 - ❤️ [File Converter](https://file-converter.org/) - A very simple tool which allows you to convert and compress one or several file(s) using the context menu of windows explorer. [![repo][repo.svg]](https://github.com/Tichau/FileConverter) ![open][open.svg]
 - ❤️ [Pandoc](https://pandoc.org/) - Universal markup converter. [![repo][repo.svg]](https://github.com/jgm/pandoc)
+- [Zetrenoid](https://zetrenoid.com/) - Free browser-based data tools to clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files without uploading them.
 
 ### File Managers
 
