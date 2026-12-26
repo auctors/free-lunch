@@ -367,6 +367,7 @@
 - [AudioStellar](https://audiostellar.xyz/) - Open source data-driven musical instrument for latent sound structure discovery and music experimentation. [![repo][repo.svg]](https://gitlab.com/ayrsd/audiostellar/) ![open][open.svg]
 - [BeepBox](https://beepbox.co/) - An online tool for sketching and sharing instrumental melodies. [![repo][repo.svg]](https://github.com/johnnesky/beepbox) ![open][open.svg]
 - [Bespoke Synth](https://www.bespokesynth.com/) - Bespoke is a software modular synthesizer. [![repo][repo.svg]](https://github.com/BespokeSynth/BespokeSynth/) ![open][open.svg]
+- [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) - Free zero-login browser and mobile 8-track beat studio, synthesizer, and drum machine with 96 factory grooves, 100 playable sounds, and instant DAW MIDI export.
 - [Helio Workstation](https://helio.fm/) - One music sequencer for all major platforms, desktop and mobile. [![repo][repo.svg]](https://github.com/helio-fm/helio-workstation) ![open][open.svg]
 - [Jamulus](https://jamulus.io/) - A networked music performance software allowing musicians to rehearse, perform and play in real-time. [![repo][repo.svg]](https://github.com/jamulussoftware/jamulus)
 - ❤️ [LMMS](https://lmms.io/) - Cross-platform music production software. [![repo][repo.svg]](https://github.com/LMMS/lmms) ![open][open.svg]
