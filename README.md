@@ -15,7 +15,7 @@
 - ![microsoft store][store.svg] - Microsoft Store App
 - ![repository][repo.svg] - Official Repository
 - ![open][open.svg] - [Open Source](https://opensource.org/licenses/) compliant
-- â¤ï¸ - My Personal Favorites
+- ❤️ - My Personal Favorites
 
 ### 3. Disclaimers & Limitations
 
@@ -435,7 +435,7 @@
 ### AI Chat & Workspace
 
 - [Cherry Studio](https://cherryai.com/) - Your AI workspace for models, agents, and productivity. [![repo][repo.svg]](https://github.com/CherryHQ/cherry-studio)
-- [Clara](https://claraverse.netlify.app/) - Your Fully Local AI Superstack â€” Not Just Another Chat UI. [![repo][repo.svg]](https://github.com/badboysm890/ClaraVerse)
+- [Clara](https://claraverse.netlify.app/) - Your Fully Local AI Superstack — Not Just Another Chat UI. [![repo][repo.svg]](https://github.com/badboysm890/ClaraVerse)
 - [Jan](https://jan.ai/) - An open source alternative to ChatGPT that runs 100% offline on your computer. [![repo][repo.svg]](https://github.com/janhq/jan) [![store][store.svg]](https://apps.microsoft.com/detail/xpdcnfn5cpzlqb) ![open][open.svg]
 - [KoboldCpp](https://koboldcpp.net/) - An easy-to-use AI text-generation software for GGML and GGUF models, inspired by the original KoboldAI. [![repo][repo.svg]](https://github.com/LostRuins/koboldcpp) ![open][open.svg]
 - [Lemonade](https://lemonade-server.ai/) - Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. [![repo][repo.svg]](https://github.com/lemonade-sdk/lemonade)
@@ -461,7 +461,7 @@
 - [Basalt](https://basaltllm.com/) - Local inference engine optimized for NVIDIA Blackwell. [![repo][repo.svg]](https://github.com/jesdga95/basalt)
 - [BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge) - Run MoE models bigger than your RAM.
 - [colibri](https://justvugg.github.io/colibri) - A hierarchical inference engine for frontier MoE models. [![repo][repo.svg]](https://github.com/JustVugg/colibri)
-- [FastFlowLM](http://fastflowlm.com/) - Run LLMs on AMD Ryzenâ„¢ AI NPUs in minutes; purpose-built and deeply optimized for the AMD NPUs. [![repo][repo.svg]](https://github.com/ROCm/FastFlowLM)
+- [FastFlowLM](http://fastflowlm.com/) - Run LLMs on AMD Ryzen™ AI NPUs in minutes; purpose-built and deeply optimized for the AMD NPUs. [![repo][repo.svg]](https://github.com/ROCm/FastFlowLM)
 - [LiteRT-LM](https://developers.google.com/edge/litert-lm/cli) - The Command Line Interface (CLI) lets you run .litertlm models on Linux, macOS, Windows, Android, or Raspberry Pi. [![repo][repo.svg]](https://github.com/google-ai-edge/LiteRT-LM)
 - [llama.cpp](https://llama.app/) - LLM inference in C/C++. [![repo][repo.svg]](https://github.com/ggml-org/llama.cpp)
 - [llamafile](https://docs.mozilla.ai/llamafile) - Distribute and run LLMs with a single file. [![repo][repo.svg]](https://github.com/mozilla-ai/llamafile)
@@ -474,21 +474,21 @@
 
 ### Audio Editors
 
-- â¤ï¸ [Audacity](https://www.audacityteam.org/) - An easy-to-use, multi-track audio editor and recorder. [![repo][repo.svg]](https://github.com/audacity/audacity) ![open][open.svg]
+- ❤️ [Audacity](https://www.audacityteam.org/) - An easy-to-use, multi-track audio editor and recorder. [![repo][repo.svg]](https://github.com/audacity/audacity) ![open][open.svg]
 - [AudioMass](https://audiomass.co/) - Free full-featured web-based audio & waveform editing tool. [![repo][repo.svg]](https://github.com/pkalogiros/audiomass)
-- â¤ï¸ [Tenacity](https://tenacityaudio.org/) - An easy-to-use, privacy-friendly, FLOSS, cross-platform multi-track audio editor/recorder. [![repo][repo.svg]](https://codeberg.org/tenacityteam/tenacity) ![open][open.svg]
-- â¤ï¸ [fre:ac](https://www.freac.org/) - A free audio converter and CD ripper with support for various popular formats and encoders. [![repo][repo.svg]](https://github.com/enzo1982/freac) [![store][store.svg]](https://apps.microsoft.com/store/detail/9P1XD8ZQJ7JD) ![open][open.svg]
+- ❤️ [Tenacity](https://tenacityaudio.org/) - An easy-to-use, privacy-friendly, FLOSS, cross-platform multi-track audio editor/recorder. [![repo][repo.svg]](https://codeberg.org/tenacityteam/tenacity) ![open][open.svg]
+- ❤️ [fre:ac](https://www.freac.org/) - A free audio converter and CD ripper with support for various popular formats and encoders. [![repo][repo.svg]](https://github.com/enzo1982/freac) [![store][store.svg]](https://apps.microsoft.com/store/detail/9P1XD8ZQJ7JD) ![open][open.svg]
 
 ### Audio Players
 
-- â¤ï¸ [AIMP](https://www.aimp.ru/) - A full-featured music player. [![store][store.svg]](https://apps.microsoft.com/store/detail/9PCLLLH15SMT)
+- ❤️ [AIMP](https://www.aimp.ru/) - A full-featured music player. [![store][store.svg]](https://apps.microsoft.com/store/detail/9PCLLLH15SMT)
 - [DeaDBeeF](https://deadbeef.sourceforge.io/) - A modular cross-platform audio player. [![repo][repo.svg]](https://github.com/DeaDBeeF-Player/deadbeef)
 - [Dopamine](https://www.digimezzo.com/) - An elegant audio player which tries to make organizing and listening to music as simple and pretty as possible. [![repo][repo.svg]](https://github.com/digimezzo/dopamine) ![open][open.svg]
-- â¤ï¸ [foobar2000](https://www.foobar2000.org/) - An advanced freeware audio player. [![store][store.svg]](https://apps.microsoft.com/store/detail/9PDJ8X9SPF2K)
+- ❤️ [foobar2000](https://www.foobar2000.org/) - An advanced freeware audio player. [![store][store.svg]](https://apps.microsoft.com/store/detail/9PDJ8X9SPF2K)
 - [Harmonoid](https://harmonoid.com/) - Elegant music app to play & manage music library. [![repo][repo.svg]](https://github.com/harmonoid/harmonoid)
 - [Moosync](https://moosync.app/) - A customizable desktop music player with a clean interface. [![repo][repo.svg]](https://github.com/Moosync/Moosync) ![open][open.svg]
 - [Museeks](https://museeks.io/) - A simple, clean and cross-platform music player. [![repo][repo.svg]](https://github.com/martpie/museeks) ![open][open.svg]
-- â¤ï¸ [MusicBee](https://www.getmusicbee.com/) - A music manager and player. [![store][store.svg]](https://apps.microsoft.com/store/detail/9P4CLT2RJ1RS)
+- ❤️ [MusicBee](https://www.getmusicbee.com/) - A music manager and player. [![store][store.svg]](https://apps.microsoft.com/store/detail/9P4CLT2RJ1RS)
 - [Musicpod](https://github.com/ubuntu-flutter-community/musicpod) - Music, radio, television and podcast player for Ubuntu, Windows, MacOs and Android. ![open][open.svg]
 - [Nagi](https://anthonyy232.github.io/Nagi/) - A fast, private music player for your local library on Windows, with Navidrome and Jellyfin streaming. [![repo][repo.svg]](https://github.com/Anthonyy232/Nagi) [![store][store.svg]](https://apps.microsoft.com/detail/9P1V1PPML3QT)
 - [Rufin](https://rufin.app/) - Cross-platform native music player for local/remote libraries and music servers. [![repo][repo.svg]](https://github.com/rufin-app/rufin)
@@ -504,9 +504,9 @@
 - [Bespoke Synth](https://www.bespokesynth.com/) - Bespoke is a software modular synthesizer. [![repo][repo.svg]](https://github.com/BespokeSynth/BespokeSynth/) ![open][open.svg]
 - [Helio Workstation](https://helio.fm/) - One music sequencer for all major platforms, desktop and mobile. [![repo][repo.svg]](https://github.com/helio-fm/helio-workstation) ![open][open.svg]
 - [Jamulus](https://jamulus.io/) - A networked music performance software allowing musicians to rehearse, perform and play in real-time. [![repo][repo.svg]](https://github.com/jamulussoftware/jamulus)
-- â¤ï¸ [LMMS](https://lmms.io/) - Cross-platform music production software. [![repo][repo.svg]](https://github.com/LMMS/lmms) ![open][open.svg]
-- â¤ï¸ [Mixxx](https://mixxx.org/) - Free DJ software that gives you everything you need to perform live mixes. [![repo][repo.svg]](https://github.com/mixxxdj/mixxx)
-- â¤ï¸ [MuseScore](https://musescore.org/) - Create, playback, and print sheet music for free. [![repo][repo.svg]](https://github.com/musescore/MuseScore) [![store][store.svg]](https://apps.microsoft.com/store/detail/9P0CNR9RWZSX)
+- ❤️ [LMMS](https://lmms.io/) - Cross-platform music production software. [![repo][repo.svg]](https://github.com/LMMS/lmms) ![open][open.svg]
+- ❤️ [Mixxx](https://mixxx.org/) - Free DJ software that gives you everything you need to perform live mixes. [![repo][repo.svg]](https://github.com/mixxxdj/mixxx)
+- ❤️ [MuseScore](https://musescore.org/) - Create, playback, and print sheet music for free. [![repo][repo.svg]](https://github.com/musescore/MuseScore) [![store][store.svg]](https://apps.microsoft.com/store/detail/9P0CNR9RWZSX)
 - [OpenMPT (ModPlug Tracker)](https://openmpt.org) - Sample-based music production program in the style of trackers such as Impulse Tracker and FastTracker. [![repo][repo.svg]](https://github.com/openmpt/openmpt) ![open][open.svg]
 - [Sonic Pi](https://sonic-pi.net/) - A code-based music creation and performance tool. [![repo][repo.svg]](https://github.com/sonic-pi-net/sonic-pi) ![open][open.svg]
 
@@ -515,7 +515,7 @@
 - [Cider](https://cider.sh/) - An open source and community oriented Apple Music client. [![repo][repo.svg]](https://github.com/ciderapp/Cider) ![open][open.svg]
 - [Lofi](https://www.lofi.rocks/) - A mini Spotify player with WebGL visualizations. [![repo][repo.svg]](https://github.com/dvx/lofi) ![open][open.svg]
 - [muffon](https://muffon.netlify.app/) - Music streaming browser. [![repo][repo.svg]](https://github.com/staniel359/muffon) ![open][open.svg]
-- â¤ï¸ [nuclear](https://nuclearplayer.com/) - Streaming music player that finds free music for you. [![repo][repo.svg]](https://github.com/nukeop/nuclear) ![open][open.svg]
+- ❤️ [nuclear](https://nuclearplayer.com/) - Streaming music player that finds free music for you. [![repo][repo.svg]](https://github.com/nukeop/nuclear) ![open][open.svg]
 - [OpenSpot Music](https://blackhatdevx.github.io/openspot-music-app/) - Stream & download high-quality music, free, no ads, no login. [![repo][repo.svg]](https://github.com/BlackHatDevX/openspot-music-app)
 - [SimpMusic](https://simpmusic.org/) - A cross-platform music app using YouTube Music for backend. [![repo][repo.svg]](https://github.com/maxrave-dev/SimpMusic) ![open][open.svg]
 - [Spotube](https://spotube.org/) - A lightweight free Spotify crossplatform-client which handles playback manually, streams music using Youtube & no Spotify premium account is needed. [![repo][repo.svg]](https://github.com/team-spotube/spotube)
@@ -526,7 +526,7 @@
 
 - [Kid3](https://kid3.kde.org/) - An open-source cross-platform audio tag editor for many audio file formats. [![repo][repo.svg]](https://sourceforge.net/projects/kid3/) ![open][open.svg]
 - [Mp3tag](https://mp3tag.de/en) - A powerful and easy-to-use tool to edit metadata of audio files. [![store][store.svg]](https://apps.microsoft.com/store/detail/mp3tag/9NN77TCQ1NC8)
-- â¤ï¸ [MusicBrainz Picard](https://picard.musicbrainz.org/) - An open-source cross-platform music tagger. [![repo][repo.svg]](https://github.com/metabrainz/picard) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NJ9Q3JR29L2) ![open][open.svg]
+- ❤️ [MusicBrainz Picard](https://picard.musicbrainz.org/) - An open-source cross-platform music tagger. [![repo][repo.svg]](https://github.com/metabrainz/picard) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NJ9Q3JR29L2) ![open][open.svg]
 - [OneTagger](https://onetagger.github.io/) - The ultimate music tagger for DJs. [![repo][repo.svg]](https://github.com/Marekkon5/onetagger) ![open][open.svg]
 
 ### Speech-to-Text & Dictation
@@ -543,13 +543,13 @@
 
 ### Sound Equalizers
 
-- â¤ï¸ [Equalizer APO](https://sourceforge.net/projects/equalizerapo/) - A system-wide equalizer. ![open][open.svg]
+- ❤️ [Equalizer APO](https://sourceforge.net/projects/equalizerapo/) - A system-wide equalizer. ![open][open.svg]
 - [FxSound](https://www.fxsound.com/) - A digital audio program built for Windows PC's. [![repo][repo.svg]](https://github.com/fxsound2/fxsound-app) ![open][open.svg]
-- â¤ï¸ [Peace Equalizer](https://sourceforge.net/projects/peace-equalizer-apo-extension/) - A Windows PC interface for Equalizer APO. ![open][open.svg]
+- ❤️ [Peace Equalizer](https://sourceforge.net/projects/peace-equalizer-apo-extension/) - A Windows PC interface for Equalizer APO. ![open][open.svg]
 
 ### Volume Control
 
-- â¤ï¸ [EarTrumpet](https://eartrumpet.app/) - A powerful volume control app for Windows. [![repo][repo.svg]](https://github.com/File-New-Project/EarTrumpet) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NBLGGH516XP) ![open][open.svg]
+- ❤️ [EarTrumpet](https://eartrumpet.app/) - A powerful volume control app for Windows. [![repo][repo.svg]](https://github.com/File-New-Project/EarTrumpet) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NBLGGH516XP) ![open][open.svg]
 - [SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute) - Per-app audio routing for Windows with a visual routing canvas and per-route volume limits. [![repo][repo.svg]](https://github.com/kunkunkunQoQ/SonicRoute) ![open][open.svg]
 - [SoundSwitch](https://soundswitch.aaflalo.me/) - SoundSwitch offers you the opportunity to switch your playback and recording devices using simple hotkeys. [![repo][repo.svg]](https://github.com/Belphemur/SoundSwitch) ![open][open.svg]
 - [Volumey](https://github.com/G-Stas/Volumey) - Volume mixer that allows you to set up global hotkeys to control your Windows audio system. [![store][store.svg]](https://apps.microsoft.com/store/detail/9MZCQ03MX0S3) ![open][open.svg]
@@ -590,12 +590,12 @@
 
 ### Cloud Storage
 
-- â¤ï¸ [Ente Photos](https://ente.io/) - End-to-end encrypted alternative to Google Photos / iCloud Photos, that makes it easy to backup and share photos and videos. [![repo][repo.svg]](https://github.com/ente-io) ![open][open.svg]
-- â¤ï¸ [Nextcloud](https://nextcloud.com/) - A suite of client-server software for creating and using file hosting services. [![repo][repo.svg]](https://github.com/nextcloud/desktop)
-- â¤ï¸ [MEGA](https://mega.nz/) - A secure, user-controlled end-to-end encrypted cloud storage and communications service with 20 GB free storage space. [![repo][repo.svg]](https://github.com/meganz)
-- â¤ï¸ [Proton Drive](https://proton.me/drive) - Secure your files, documents and photos with end-to-end encryption. ![open][open.svg]
-- â¤ï¸ [Sync](https://www.sync.com/) - A file storage and document collaboration platform.
-- â¤ï¸ [Tresorit](https://tresorit.com/) - Tresorit is the ultra-secure place in the cloud to store, sync, and share files within your organization and with external partners.
+- ❤️ [Ente Photos](https://ente.io/) - End-to-end encrypted alternative to Google Photos / iCloud Photos, that makes it easy to backup and share photos and videos. [![repo][repo.svg]](https://github.com/ente-io) ![open][open.svg]
+- ❤️ [Nextcloud](https://nextcloud.com/) - A suite of client-server software for creating and using file hosting services. [![repo][repo.svg]](https://github.com/nextcloud/desktop)
+- ❤️ [MEGA](https://mega.nz/) - A secure, user-controlled end-to-end encrypted cloud storage and communications service with 20 GB free storage space. [![repo][repo.svg]](https://github.com/meganz)
+- ❤️ [Proton Drive](https://proton.me/drive) - Secure your files, documents and photos with end-to-end encryption. ![open][open.svg]
+- ❤️ [Sync](https://www.sync.com/) - A file storage and document collaboration platform.
+- ❤️ [Tresorit](https://tresorit.com/) - Tresorit is the ultra-secure place in the cloud to store, sync, and share files within your organization and with external partners.
 - ~~[Internxt Drive](https://internxt.com/) - A zero-knowledge cloud storage service based on best-in-class privacy and security.~~ [![repo][repo.svg]](https://github.com/internxt)
 
 ### Others
@@ -605,14 +605,14 @@
 - [Duplicati](https://github.com/duplicati/duplicati) - Store securely encrypted backups in the cloud! ![open][open.svg]
 - [FreeFileSync](https://freefilesync.org/) - Folder comparison and synchronization software that creates and manages backup copies of all your important files.
 - [Kopia](https://kopia.io/) - A simple, cross-platform tool for managing encrypted backups in the cloud. [![repo][repo.svg]](https://github.com/kopia/kopia) ![open][open.svg]
-- â¤ï¸ [Rclone](https://rclone.org/) - A command-line program to sync files and directories to and from different cloud storage providers. [![repo][repo.svg]](https://github.com/rclone/rclone) ![open][open.svg]
+- ❤️ [Rclone](https://rclone.org/) - A command-line program to sync files and directories to and from different cloud storage providers. [![repo][repo.svg]](https://github.com/rclone/rclone) ![open][open.svg]
 - [RClone Manager](https://hakanismail.info/zarestia/rclone-manager/) - A cross-platform GUI application designed to help users manage Rclone remotes efficiently. [![repo][repo.svg]](https://github.com/Zarestia-Dev/rclone-manager)
 - [Rclone UI](https://rcloneui.com/) - The cross-platform GUI for rclone & S3. [![repo][repo.svg]](https://github.com/rclone/rclone-ui)
 - [restic](https://restic.net/) - Fast, secure, efficient backup program. [![repo][repo.svg]](https://github.com/restic/restic) ![open][open.svg]
 - [Skykeep](https://github.com/YashwanthKamireddi/Skykeep) - Native iCloud apps for Windows and Linux, built in Rust.
-- â¤ï¸ [Syncthing](https://syncthing.net/) - A continuous file synchronization program. [![repo][repo.svg]](https://github.com/syncthing/syncthing) ![open][open.svg]
+- ❤️ [Syncthing](https://syncthing.net/) - A continuous file synchronization program. [![repo][repo.svg]](https://github.com/syncthing/syncthing) ![open][open.svg]
 - [Vykar Backup](https://vykar.borgbase.com/) - Fast, resource-efficient encrypted backups in Rust with a native desktop app, CLI, and built-in scheduler. [![repo][repo.svg]](https://github.com/borgbase/vykar)
-- â¤ï¸ [ChoEazyCopy](https://github.com/Cinchoo/ChoEazyCopy) - Simple and powerful RoboCopy GUI. ![open][open.svg]
+- ❤️ [ChoEazyCopy](https://github.com/Cinchoo/ChoEazyCopy) - Simple and powerful RoboCopy GUI. ![open][open.svg]
 - [Ultracopier](https://github.com/alphaonex86/Ultracopier) - Ultracopier acts as a replacement for files copy dialogs. ![open][open.svg]
 - [Ludusavi](https://github.com/mtkennerly/ludusavi) - A tool for backing up your PC video game save data. ![open][open.svg]
 
@@ -633,7 +633,7 @@
 ### Ebook Readers
 
 - [Anx Reader](https://anx.anxcye.com/) - Featuring powerful AI capabilities and supporting various e-book formats, it makes reading smarter and more focused. [![repo][repo.svg]](https://github.com/Anxcye/anx-reader)
-- â¤ï¸ [Okular](https://okular.kde.org/) - A universal document viewer. [![store][store.svg]](https://apps.microsoft.com/store/detail/9N41MSQ1WNM8)
+- ❤️ [Okular](https://okular.kde.org/) - A universal document viewer. [![store][store.svg]](https://apps.microsoft.com/store/detail/9N41MSQ1WNM8)
 - [Sumatra PDF](http://www.sumatrapdfreader.org/) - A free PDF, eBook (ePub, Mobi), XPS, DjVu, CHM, Comic Book (CBZ and CBR) viewer. [![repo][repo.svg]](https://github.com/sumatrapdfreader/sumatrapdf)
 - [Sioyek](https://sioyek.info/) - A PDF viewer designed for reading research papers and technical books. [![repo][repo.svg]](https://github.com/ahrm/sioyek) ![open][open.svg]
 - [Alexandria](https://github.com/btpf/Alexandria) - A minimalistic cross-platform eBook reader built with Tauri, Epub.js, and Typescript. ![open][open.svg]
@@ -662,12 +662,12 @@
 
 ### Browsers
 
-- â¤ï¸ [Brave](https://www.brave.com/) - A fast, private and secure web browser. [![repo][repo.svg]](https://github.com/brave/brave-browser) [![store][store.svg]](https://apps.microsoft.com/store/detail/brave-browser/XP8C9QZMS2PC1T) ![open][open.svg]
-- â¤ï¸ [Firefox](https://www.mozilla.org/en-US/firefox/new/) - Get the browser that protects whatâ€™s important. [![store][store.svg]](https://apps.microsoft.com/store/detail/9NZVDKPMR9RD) ![open][open.svg]
+- ❤️ [Brave](https://www.brave.com/) - A fast, private and secure web browser. [![repo][repo.svg]](https://github.com/brave/brave-browser) [![store][store.svg]](https://apps.microsoft.com/store/detail/brave-browser/XP8C9QZMS2PC1T) ![open][open.svg]
+- ❤️ [Firefox](https://www.mozilla.org/en-US/firefox/new/) - Get the browser that protects what’s important. [![store][store.svg]](https://apps.microsoft.com/store/detail/9NZVDKPMR9RD) ![open][open.svg]
 - [Helium](https://helium.computer/) - Private, fast, and honest web browser. [![repo][repo.svg]](https://github.com/imputnet/helium)
-- â¤ï¸ [LibreWolf](https://librewolf.net/) - A fork of Firefox, focused on privacy, security and freedom. [![repo][repo.svg]](https://gitlab.com/librewolf-community/browser/windows) [![store][store.svg]](https://apps.microsoft.com/detail/9nvn9sz8kfd7) ![open][open.svg]
-- â¤ï¸ [Mullvad Browser](https://mullvad.net/en/browser) - Privacy-focused browser for Linux, macOS and Windows. [![repo][repo.svg]](https://github.com/mullvad/mullvad-browser) ![open][open.svg]
-- â¤ï¸ [Tor Browser](https://www.torproject.org/) - A web broswer that anonymizes your web traffic using the Tor network. [![repo][repo.svg]](https://github.com/torproject)
+- ❤️ [LibreWolf](https://librewolf.net/) - A fork of Firefox, focused on privacy, security and freedom. [![repo][repo.svg]](https://gitlab.com/librewolf-community/browser/windows) [![store][store.svg]](https://apps.microsoft.com/detail/9nvn9sz8kfd7) ![open][open.svg]
+- ❤️ [Mullvad Browser](https://mullvad.net/en/browser) - Privacy-focused browser for Linux, macOS and Windows. [![repo][repo.svg]](https://github.com/mullvad/mullvad-browser) ![open][open.svg]
+- ❤️ [Tor Browser](https://www.torproject.org/) - A web broswer that anonymizes your web traffic using the Tor network. [![repo][repo.svg]](https://github.com/torproject)
 - ~~[Min](https://minbrowser.org/) - A fast, minimal browser that protects your privacy.~~ [![repo][repo.svg]](https://github.com/minbrowser/min)
 
 ### Extensions
@@ -684,11 +684,11 @@
 
 - [AdNauseam](https://adnauseam.io/) - Fight back against advertising surveillance. [![repo][repo.svg]](https://github.com/dhowe/AdNauseam) ![open][open.svg]
 - [ClearURLs](http://docs.clearurls.xyz/) - This extension will automatically remove tracking elements from URLs to help protect your privacy when browsing the Internet. [![repo][repo.svg]](https://github.com/ClearURLs/Addon) ![open][open.svg]
-- â¤ï¸ [FastForward](https://fastforward.team/) - FastForward automatically skips annoying link shorteners. [![repo][repo.svg]](https://github.com/FastForwardTeam/FastForward)
-- â¤ï¸ [LibRedirect](https://libredirect.manerakai.com/) - A web extension that redirects popular sites to alternative privacy-friendly frontends and backends. [![repo][repo.svg]](https://github.com/libredirect/browser_extension) ![open][open.svg]
-- â¤ï¸ [LocalCDN](https://www.localcdn.org/) - A web browser extension that emulates Content Delivery Networks to improve your online privacy. [![repo][repo.svg]](https://codeberg.org/nobody/LocalCDN) ![open][open.svg]
+- ❤️ [FastForward](https://fastforward.team/) - FastForward automatically skips annoying link shorteners. [![repo][repo.svg]](https://github.com/FastForwardTeam/FastForward)
+- ❤️ [LibRedirect](https://libredirect.manerakai.com/) - A web extension that redirects popular sites to alternative privacy-friendly frontends and backends. [![repo][repo.svg]](https://github.com/libredirect/browser_extension) ![open][open.svg]
+- ❤️ [LocalCDN](https://www.localcdn.org/) - A web browser extension that emulates Content Delivery Networks to improve your online privacy. [![repo][repo.svg]](https://codeberg.org/nobody/LocalCDN) ![open][open.svg]
 - [Mailvelope](https://github.com/mailvelope/mailvelope) - Browser extension for OpenPGP encryption with Webmail. ![open][open.svg]
-- â¤ï¸ [uBlock Origin](https://github.com/gorhill/uBlock) - An efficient blocker for Chromium and Firefox. Fast and lean. ![open][open.svg]
+- ❤️ [uBlock Origin](https://github.com/gorhill/uBlock) - An efficient blocker for Chromium and Firefox. Fast and lean. ![open][open.svg]
 - [uBO Lite](https://github.com/uBlockOrigin/uBOL-home) - uBO Lite (uBOL) is a permission-less content blocker based on the MV3 API. ![open][open.svg]
 
 #### Bookmark Managers
@@ -698,25 +698,25 @@
 
 #### Others
 
-- â¤ï¸ [Automa](https://www.automa.site/) - A chrome extension for automating your browser by connecting blocks. [![repo][repo.svg]](https://github.com/AutomaApp/automa)
+- ❤️ [Automa](https://www.automa.site/) - A chrome extension for automating your browser by connecting blocks. [![repo][repo.svg]](https://github.com/AutomaApp/automa)
 - [BetterViewer](https://github.com/Ademking/BetterViewer) - A replacement for the image viewing mode built into Firefox and Chrome-based web browsers. ![open][open.svg]
 - [Caramel](https://grabcaramel.com/) - The open-source and privacy-first alternative to Honey. [![repo][repo.svg]](https://github.com/DevinoSolutions/caramel)
-- â¤ï¸ [Dark Reader](https://darkreader.org/) - Dark Reader analyzes web pages and aims to reduce eyestrain while browsing the web. [![repo][repo.svg]](https://github.com/darkreader/darkreader) ![open][open.svg]
+- ❤️ [Dark Reader](https://darkreader.org/) - Dark Reader analyzes web pages and aims to reduce eyestrain while browsing the web. [![repo][repo.svg]](https://github.com/darkreader/darkreader) ![open][open.svg]
 - [FastStream](https://faststream.online/) - Stream videos without buffering in the browser. [![repo][repo.svg]](https://github.com/Andrews54757/FastStream) ![open][open.svg]
 - [Gesturefy](https://github.com/Robbendebiene/Gesturefy) - A customizable Firefox mouse gesture add-on with a variety of different commands. ![open][open.svg]
 - [Librezam](https://github.com/FoxRefire/Librezam) - Song recognition webextension using Shazam API.
 - [Marinara](https://github.com/schmich/marinara) - A time management assistant for Chrome that follows the Pomodoro Technique. ![open][open.svg]
-- â¤ï¸ [Omni](https://github.com/alyssaxuu/omni) - The all-in-one tool to supercharge your productivity keyboard. ![open][open.svg]
+- ❤️ [Omni](https://github.com/alyssaxuu/omni) - The all-in-one tool to supercharge your productivity keyboard. ![open][open.svg]
 - [Read Aloud](https://readaloud.app/) - A Text to Speech Voice Reader extension for your browser! [![repo][repo.svg]](https://github.com/ken107/read-aloud) ![open][open.svg]
 - [OpenScreenShot](https://openscreenshot.app/) - A privacy-first, free, open-source screenshot extension. [![repo][repo.svg]](https://github.com/pghqdev/OpenScreenShot)
-- â¤ï¸ [Screenity](https://github.com/alyssaxuu/screenity) - The most powerful screen recorder & annotation tool for Chrome. ![open][open.svg]
+- ❤️ [Screenity](https://github.com/alyssaxuu/screenity) - The most powerful screen recorder & annotation tool for Chrome. ![open][open.svg]
 - [Search by Image](https://github.com/dessant/search-by-image) - A browser extension that makes effortless reverse image searches possible, and comes with support for more than 30 search engines. ![open][open.svg]
 - [Time Tracker - Web Habit Builder](https://time-tracker-4-browser.app/) - A browser extension that helps you track time, analyze your habits and block addictive sites. [![repo][repo.svg]](https://github.com/sheepzh/time-tracker-4-browser)
 - [FluentRead](https://read.thinkstu.com/) - An open-source browser extension for bilingual translation. [![repo][repo.svg]](https://github.com/FluentRead/FluentRead)
-- â¤ï¸ [Translate Web Pages](https://github.com/FilipePS/Traduzir-paginas-web) - Translate your page in real time using Google or Yandex. ![open][open.svg]
+- ❤️ [Translate Web Pages](https://github.com/FilipePS/Traduzir-paginas-web) - Translate your page in real time using Google or Yandex. ![open][open.svg]
 - [uBlacklist](https://ublacklist.github.io/) - Blocks specific sites from appearing in Google search results. [![repo][repo.svg]](https://github.com/iorate/ublacklist) ![open][open.svg]
 - [Unclutter](https://github.com/lindylearn/unclutter) - A modern reader mode and article library for your browser. ![open][open.svg]
-- â¤ï¸ [Violentmonkey](https://violentmonkey.github.io/) - An open source userscript manager. [![repo][repo.svg]](https://github.com/violentmonkey/violentmonkey) ![open][open.svg]
+- ❤️ [Violentmonkey](https://violentmonkey.github.io/) - An open source userscript manager. [![repo][repo.svg]](https://github.com/violentmonkey/violentmonkey) ![open][open.svg]
 - [Web Scrobbler](https://webscrobbler.com/) - Web Scrobbler helps online music listeners to scrobble their playback history. [![repo][repo.svg]](https://github.com/web-scrobbler/web-scrobbler) ![open][open.svg]
 - [Yomitan](https://yomitan.wiki/) - Pop-up dictionary browser extension for language learning. [![repo][repo.svg]](https://github.com/yomidevs/yomitan)
 
@@ -732,19 +732,19 @@
 - [OpenWren](https://openwren.app/) - The private mail app that writes with you. [![repo][repo.svg]](https://github.com/VinceGHER/openwren)
 - [Pelton](https://pelton.app/) - An open-source email client built around your privacy, cross-platform with zero telemetry, fully yours. [![repo][repo.svg]](https://github.com/peltonapp/Pelton)
 - [Penguin Mail](https://penguin-mail.com/) - Mail and calendar for Linux, macOS and Windows. [![repo][repo.svg]](https://github.com/c9dev/penguin-mail)
-- â¤ï¸ [Thunderbird](https://www.thunderbird.net/) - A free email application thatâ€™s easy to set up and customize. [![store][store.svg]](https://apps.microsoft.com/detail/9pm5vm1s3vmq) ![open][open.svg]
+- ❤️ [Thunderbird](https://www.thunderbird.net/) - A free email application that’s easy to set up and customize. [![store][store.svg]](https://apps.microsoft.com/detail/9pm5vm1s3vmq) ![open][open.svg]
 - [Wino Mail](https://www.winomail.app/) - Built-in Mail & Calendars app clone for Windows. [![repo][repo.svg]](https://github.com/bkaankose/Wino-Mail) [![store][store.svg]](https://apps.microsoft.com/detail/9ncrcvjc50wl) ![open][open.svg]
 
 #### Email Forwarding Services
 
-- â¤ï¸ [AnonAddy](https://addy.io/) - Anonymous Email Forwarding. [![repo][repo.svg]](https://github.com/anonaddy) ![open][open.svg]
-- â¤ï¸ [Firefox Relay](https://relay.firefox.com/) - Keep your email safe from hackers and trackers. [![repo][repo.svg]](https://github.com/mozilla/fx-private-relay) ![open][open.svg]
-- â¤ï¸ [SimpleLogin](https://simplelogin.io/) - Receive and send emails anonymously. [![repo][repo.svg]](https://github.com/simple-login) ![open][open.svg]
+- ❤️ [AnonAddy](https://addy.io/) - Anonymous Email Forwarding. [![repo][repo.svg]](https://github.com/anonaddy) ![open][open.svg]
+- ❤️ [Firefox Relay](https://relay.firefox.com/) - Keep your email safe from hackers and trackers. [![repo][repo.svg]](https://github.com/mozilla/fx-private-relay) ![open][open.svg]
+- ❤️ [SimpleLogin](https://simplelogin.io/) - Receive and send emails anonymously. [![repo][repo.svg]](https://github.com/simple-login) ![open][open.svg]
 
 #### Email Providers
 
-- â¤ï¸ [Protonmail](https://proton.me/) - An email provider/service that respects privacy and puts people first. [![repo][repo.svg]](https://github.com/ProtonMail)
-- â¤ï¸ [Tuta Mail](https://tuta.com/) - A secure email service. [![repo][repo.svg]](https://github.com/tutao/tutanota) ![open][open.svg]
+- ❤️ [Protonmail](https://proton.me/) - An email provider/service that respects privacy and puts people first. [![repo][repo.svg]](https://github.com/ProtonMail)
+- ❤️ [Tuta Mail](https://tuta.com/) - A secure email service. [![repo][repo.svg]](https://github.com/tutao/tutanota) ![open][open.svg]
 
 #### Temporary Email Services
 
@@ -756,10 +756,10 @@
 
 ### IM
 
-- â¤ï¸ [Element](https://element.io/) - Secure and independent communication, connected via Matrix. [![repo][repo.svg]](https://github.com/vector-im/element-desktop) ![open][open.svg]
+- ❤️ [Element](https://element.io/) - Secure and independent communication, connected via Matrix. [![repo][repo.svg]](https://github.com/vector-im/element-desktop) ![open][open.svg]
 - [Session](https://getsession.org/) - An end-to-end encrypted messenger. [![repo][repo.svg]](https://github.com/loki-project/session-desktop) ![open][open.svg]
-- â¤ï¸ [Signal](https://signal.org/) - A messaging app with an unexpected focus on privacy, combined with all the features expected from a modern IM app. [![repo][repo.svg]](https://github.com/signalapp) ![open][open.svg]
-- â¤ï¸ [SimpleX](https://simplex.chat/) - The first messenger without user IDs. [![repo][repo.svg]](https://github.com/simplex-chat/simplex-chat) ![open][open.svg]
+- ❤️ [Signal](https://signal.org/) - A messaging app with an unexpected focus on privacy, combined with all the features expected from a modern IM app. [![repo][repo.svg]](https://github.com/signalapp) ![open][open.svg]
+- ❤️ [SimpleX](https://simplex.chat/) - The first messenger without user IDs. [![repo][repo.svg]](https://github.com/simplex-chat/simplex-chat) ![open][open.svg]
 - [Ferdium](https://ferdium.org/) - A desktop app that helps you organize how you use your favourite apps by combining them into one application. [![repo][repo.svg]](https://github.com/ferdium/ferdium-app) ![open][open.svg]
 - [Hamsket](https://github.com/TheGoddessInari/hamsket) - Free messaging and emailing app that combines common web applications into one. ![open][open.svg]
 - [Flare](https://flareapp.moe/) - Browse Mastodon, Bluesky, X, Misskey, Nostr, Pixiv, Fanbox and RSS all in one app. [![repo][repo.svg]](https://github.com/flaresocialapp/Flare) [![store][store.svg]](https://apps.microsoft.com/detail/9NLRN0BKZ357)
@@ -771,10 +771,10 @@
 
 - [Glimesh](https://glimesh.tv/) - A next generation live streaming platform built by the community, for the community. [![repo][repo.svg]](https://github.com/Glimesh/glimesh.tv)
 - [LBRY](https://lbry.com/) - A decentralized video sharing network. [![repo][repo.svg]](https://github.com/lbryio)
-- â¤ï¸ [PeerTube](https://joinpeertube.org/) - A free, decentralized and federated video platform. [![repo][repo.svg]](https://github.com/Chocobozzz/PeerTube) ![open][open.svg]
+- ❤️ [PeerTube](https://joinpeertube.org/) - A free, decentralized and federated video platform. [![repo][repo.svg]](https://github.com/Chocobozzz/PeerTube) ![open][open.svg]
 - [Lemmy](https://join-lemmy.org/) - A link aggregator / Reddit clone for the fediverse. [![repo][repo.svg]](https://github.com/LemmyNet/lemmy) ![open][open.svg]
-- â¤ï¸ [Mastodon](https://joinmastodon.org/) - Globally interconnected microblogging community. [![repo][repo.svg]](https://github.com/mastodon/mastodon) ![open][open.svg]
-- â¤ï¸ [WriteFreely](https://writefreely.org/) - A clean, simple publishing platform made for writers. [![repo][repo.svg]](https://github.com/writefreely/writefreely) ![open][open.svg]
+- ❤️ [Mastodon](https://joinmastodon.org/) - Globally interconnected microblogging community. [![repo][repo.svg]](https://github.com/mastodon/mastodon) ![open][open.svg]
+- ❤️ [WriteFreely](https://writefreely.org/) - A clean, simple publishing platform made for writers. [![repo][repo.svg]](https://github.com/writefreely/writefreely) ![open][open.svg]
 
 ## Development
 
@@ -804,27 +804,27 @@
 ### Text Editors
 
 - [Brackets](https://brackets.io/) - Brackets is a modern text editor that makes it easy to design in the browser. [![repo][repo.svg]](https://github.com/brackets-cont/brackets)
-- [GNU Emacs](https://www.gnu.org/software/emacs/) - An extensible, customizable, free/libre text editor â€” and more. [![repo][repo.svg]](https://github.com/emacs-mirror/emacs) ![open][open.svg]
-- â¤ï¸ [Gram](https://gram-editor.com/) - A source code editor and an IDE. [![repo][repo.svg]](https://codeberg.org/GramEditor/gram)
+- [GNU Emacs](https://www.gnu.org/software/emacs/) - An extensible, customizable, free/libre text editor — and more. [![repo][repo.svg]](https://github.com/emacs-mirror/emacs) ![open][open.svg]
+- ❤️ [Gram](https://gram-editor.com/) - A source code editor and an IDE. [![repo][repo.svg]](https://codeberg.org/GramEditor/gram)
 - [Helix](https://helix-editor.com/) - A post-modern modal text editor. [![repo][repo.svg]](https://github.com/helix-editor/helix) ![open][open.svg]
 - [Heynote](https://heynote.com/) - A dedicated scratchpad for developers. [![repo][repo.svg]](https://github.com/heyman/heynote) ![open][open.svg]
-- â¤ï¸ [Kate](https://kate-editor.org/) - A multi-document text editor. [![store][store.svg]](https://apps.microsoft.com/store/detail/9NWMW7BB59HW)
+- ❤️ [Kate](https://kate-editor.org/) - A multi-document text editor. [![store][store.svg]](https://apps.microsoft.com/store/detail/9NWMW7BB59HW)
 - [Lapce](https://lap.dev/lapce/) - Lightning-fast and Powerful Code Editor written in Rust. [![repo][repo.svg]](https://github.com/lapce/lapce) ![open][open.svg]
 - [Lite XL](https://lite-xl.com/) - A lightweight text editor written in Lua. [![repo][repo.svg]](https://github.com/lite-xl/lite-xl) ![open][open.svg]
-- â¤ï¸ [Notepad++](https://notepad-plus-plus.org/) - A free source code editor and Notepad replacement that supports several languages. [![repo][repo.svg]](https://github.com/notepad-plus-plus/notepad-plus-plus) ![open][open.svg]
-- â¤ï¸ [Notepads](https://www.notepadsapp.com/) - A modern, lightweight text editor with a minimalist design. [![repo][repo.svg]](https://github.com/JasonStein/Notepads) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NHL4NSC67WM) ![open][open.svg]
+- ❤️ [Notepad++](https://notepad-plus-plus.org/) - A free source code editor and Notepad replacement that supports several languages. [![repo][repo.svg]](https://github.com/notepad-plus-plus/notepad-plus-plus) ![open][open.svg]
+- ❤️ [Notepads](https://www.notepadsapp.com/) - A modern, lightweight text editor with a minimalist design. [![repo][repo.svg]](https://github.com/JasonStein/Notepads) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NHL4NSC67WM) ![open][open.svg]
 - [Notepad Next](https://github.com/dail8859/NotepadNext) - A cross-platform, reimplementation of Notepad++.
 - [Pulsar](https://pulsar-edit.dev/) - A Community-led Hyper-Hackable Text Editor, Forked from Atom, built on Electron. [![repo][repo.svg]](https://github.com/pulsar-edit/pulsar) ![open][open.svg]
 - [RSCode](https://rscode.app/) - Visual Studio Code, rebuilt in Rust. [![repo][repo.svg]](https://github.com/rokartur/rscode)
 - [Visual Studio Code](https://code.visualstudio.com/) - A free, lightweight, and extensible code editor. [![repo][repo.svg]](https://github.com/microsoft/vscode) [![store][store.svg]](https://apps.microsoft.com/store/detail/visual-studio-code/XP9KHM4BK9FZ7Q) ![open][open.svg]
-- â¤ï¸ [VSCodium](https://vscodium.com/) - A community-driven, freely-licensed binary distribution of Microsoftâ€™s editor VS Code. [![repo][repo.svg]](https://github.com/VSCodium/vscodium) ![open][open.svg]
+- ❤️ [VSCodium](https://vscodium.com/) - A community-driven, freely-licensed binary distribution of Microsoft’s editor VS Code. [![repo][repo.svg]](https://github.com/VSCodium/vscodium) ![open][open.svg]
 - [Zed](https://zed.dev/) - A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. [![repo][repo.svg]](https://github.com/zed-industries/zed)
 
 ### Others
 
-- â¤ï¸ [adb](https://developer.android.com/studio/releases/platform-tools) - A programming tool used for the debugging of Android-based devices.
+- ❤️ [adb](https://developer.android.com/studio/releases/platform-tools) - A programming tool used for the debugging of Android-based devices.
 - [Coreutils](https://github.com/microsoft/coreutils) - UNIX-style core utilities for Windows. The same commands and pipelines you use on Linux, macOS, and WSL - natively.
-- â¤ï¸ [DevToys](https://devtoys.app/) - A Swiss Army knife for developers. [![repo][repo.svg]](https://github.com/veler/DevToys) [![store][store.svg]](https://apps.microsoft.com/store/detail/9PGCV4V3BK4W) ![open][open.svg]
+- ❤️ [DevToys](https://devtoys.app/) - A Swiss Army knife for developers. [![repo][repo.svg]](https://github.com/veler/DevToys) [![store][store.svg]](https://apps.microsoft.com/store/detail/9PGCV4V3BK4W) ![open][open.svg]
 - [IT Tools](https://it-tools.tech/) - Collection of handy online tools for developers, with great UX. [![repo][repo.svg]](https://github.com/CorentinTh/it-tools) ![open][open.svg]
 - [GitButler](https://gitbutler.com/) - Git branch management tool, built from the ground up for modern workflows. [![repo][repo.svg]](https://github.com/gitbutlerapp/gitbutler) ![open][open.svg]
 - [Gitnuro](https://gitnuro.com/) - A FOSS Git multiplatform client for newbies and pros. [![repo][repo.svg]](https://github.com/JetpackDuba/Gitnuro) ![open][open.svg]
@@ -859,7 +859,7 @@
 - [Lux](https://github.com/iawia002/lux) - A fast and simple video downloader built with Go. ![open][open.svg]
 - [You-Get](https://you-get.org/) - A tiny command-line utility to download media contents (videos, audios, images) from the Web. [![repo][repo.svg]](https://github.com/soimort/you-get) ![open][open.svg]
 - [youtube-dl](http://ytdl-org.github.io/youtube-dl/) - Command-line program to download videos from YouTube.com and other video sites. [![repo][repo.svg]](https://github.com/ytdl-org/youtube-dl)
-- â¤ï¸ [YT-DLP](https://github.com/yt-dlp/yt-dlp) - A youtube-dl fork with additional features and fixes.
+- ❤️ [YT-DLP](https://github.com/yt-dlp/yt-dlp) - A youtube-dl fork with additional features and fixes.
 - [Media Downloader](https://github.com/mhogomchungu/media-downloader) - A Qt/C++ front end to youtube-dl.
 - [Open Video Downloader](https://jely2002.github.io/youtube-dl-gui/) - A cross-platform GUI for youtube-dl made in Electron and node.js. [![repo][repo.svg]](https://github.com/jely2002/youtube-dl-gui) [![store][store.svg]](https://apps.microsoft.com/store/detail/open-video-downloader/9P53S4T9ZNJ5) ![open][open.svg]
 - [Tartube](https://github.com/axcore/tartube) - A GUI front-end for youtube-dl. ![open][open.svg]
@@ -879,8 +879,8 @@
 - [Instant.io](https://instant.io/) - Streaming file transfer over WebTorrent (torrents on the web). [![repo][repo.svg]](https://github.com/webtorrent/instant.io) ![open][open.svg]
 - [PicoTorrent](https://github.com/picotorrent/picotorrent) - A tiny and minimal BitTorrent client.
 - [PikaTorrent](https://www.pikatorrent.com/) - A modern, simple, connected, and electric BitTorrent app. [![repo][repo.svg]](https://github.com/G-Ray/pikatorrent) [![store][store.svg]](https://apps.microsoft.com/store/detail/9N9GJQ9BDJW3) ![open][open.svg]
-- â¤ï¸ [qBittorrent](https://www.qbittorrent.org/) - qBittorrent aims to be a good alternative to all other bittorrent clients out there. [![repo][repo.svg]](https://github.com/qbittorrent/qBittorrent) ![open][open.svg]
-- â¤ï¸ [Transmission](https://transmissionbt.com/) - A fast, easy, and free BitTorrent client. [![repo][repo.svg]](https://github.com/transmission/transmission)
+- ❤️ [qBittorrent](https://www.qbittorrent.org/) - qBittorrent aims to be a good alternative to all other bittorrent clients out there. [![repo][repo.svg]](https://github.com/qbittorrent/qBittorrent) ![open][open.svg]
+- ❤️ [Transmission](https://transmissionbt.com/) - A fast, easy, and free BitTorrent client. [![repo][repo.svg]](https://github.com/transmission/transmission)
 - [Webtor](https://webtor.io/) - Stream & download torrents in your browser. [![repo][repo.svg]](https://github.com/webtor-io)
 - [WebTorrent](https://webtorrent.io/desktop) - The streaming torrent app. [![repo][repo.svg]](https://github.com/webtorrent/webtorrent-desktop) ![open][open.svg]
 
@@ -898,7 +898,7 @@
 - [Qiqqa](https://jimmejardine.github.io/qiqqa-open-source-website/) - A free research and reference manager. [![repo][repo.svg]](https://github.com/jimmejardine/qiqqa-open-source) ![open][open.svg]
 - [Wispar](https://wispar.app/) - Stay up-to-date with academic journals and the latest research articles! [![repo][repo.svg]](https://github.com/Scriptbash/Wispar)
 - [ZoteroBib](https://zbib.org/) - ZoteroBib helps you build a bibliography instantly from any computer or device.
-- â¤ï¸ [Zotero](https://www.zotero.org/) - A free, easy-to-use tool to help you collect, organize, cite, and share your research sources. [![repo][repo.svg]](https://github.com/zotero/zotero) ![open][open.svg]
+- ❤️ [Zotero](https://www.zotero.org/) - A free, easy-to-use tool to help you collect, organize, cite, and share your research sources. [![repo][repo.svg]](https://github.com/zotero/zotero) ![open][open.svg]
 
 ### Translators
 
@@ -935,32 +935,32 @@
 
 ### Duplicate File Finders
 
-- â¤ï¸ [Czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
-- â¤ï¸ [dupeGuru](https://dupeguru.voltaicideas.net/) - A cross-platform GUI tool to find duplicate files in a system. [![repo][repo.svg]](https://github.com/arsenetar/dupeguru) ![open][open.svg]
+- ❤️ [Czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
+- ❤️ [dupeGuru](https://dupeguru.voltaicideas.net/) - A cross-platform GUI tool to find duplicate files in a system. [![repo][repo.svg]](https://github.com/arsenetar/dupeguru) ![open][open.svg]
 - [Video Duplicate Finder](https://github.com/0x90d/videoduplicatefinder) - A cross-platform software to find duplicated video (and image) files on hard disk based on similiarity.
 
 ### File Archivers
 
-- â¤ï¸ [7-Zip](https://www.7-zip.org/) - A file archiver with a high compression ratio.
+- ❤️ [7-Zip](https://www.7-zip.org/) - A file archiver with a high compression ratio.
 - [NanaZip](https://github.com/M2Team/NanaZip) - The 7-Zip derivative intended for the modern Windows experience. [![store][store.svg]](https://apps.microsoft.com/store/detail/9N8G7TSCL18R)
-- â¤ï¸ [PeaZip](https://peazip.github.io/) - A free file manager and file archiver. [![repo][repo.svg]](https://github.com/peazip/PeaZip) ![open][open.svg]
+- ❤️ [PeaZip](https://peazip.github.io/) - A free file manager and file archiver. [![repo][repo.svg]](https://github.com/peazip/PeaZip) ![open][open.svg]
 
 ### File Converters
 
 - [Convertio](https://convertio.co) - Easy tool to convert files online.
-- â¤ï¸ [Dangerzone](https://dangerzone.rocks/) - Take potentially dangerous PDFs, office documents, or images and convert them to a safe PDF. [![repo][repo.svg]](https://github.com/firstlookmedia/dangerzone) ![open][open.svg]
-- â¤ï¸ [File Converter](https://file-converter.org/) - A very simple tool which allows you to convert and compress one or several file(s) using the context menu of windows explorer. [![repo][repo.svg]](https://github.com/Tichau/FileConverter) ![open][open.svg]
+- ❤️ [Dangerzone](https://dangerzone.rocks/) - Take potentially dangerous PDFs, office documents, or images and convert them to a safe PDF. [![repo][repo.svg]](https://github.com/firstlookmedia/dangerzone) ![open][open.svg]
+- ❤️ [File Converter](https://file-converter.org/) - A very simple tool which allows you to convert and compress one or several file(s) using the context menu of windows explorer. [![repo][repo.svg]](https://github.com/Tichau/FileConverter) ![open][open.svg]
 - [Filee](https://filee.sh/) - Free, open-source file converter. [![repo][repo.svg]](https://github.com/KnifeLemon/Filee) [![store][store.svg]](https://apps.microsoft.com/detail/xpdcn05l89ws0c)
-- â¤ï¸ [Pandoc](https://pandoc.org/) - Universal markup converter. [![repo][repo.svg]](https://github.com/jgm/pandoc)
+- ❤️ [Pandoc](https://pandoc.org/) - Universal markup converter. [![repo][repo.svg]](https://github.com/jgm/pandoc)
 - [VERT](https://vert.sh/) - The next-generation file converter. Open source, fully local* and free forever. [![repo][repo.svg]](https://github.com/VERT-sh/VERT)
 
 ### File Managers
 
 - [AI File Sorter](https://filesorter.app/) - Cross-platform desktop application for content-aware file organization and renaming. [![repo][repo.svg]](https://github.com/hyperfield/ai-file-sorter)
 - [Arke](https://github.com/Koimsurai/Arke) - A fast, beautiful file explorer for Windows that never makes you wait.
-- â¤ï¸ [Double Commander](https://doublecmd.sourceforge.io/) - A free cross platform open source file manager with two panels side by side. [![repo][repo.svg]](https://github.com/doublecmd/doublecmd)
+- ❤️ [Double Commander](https://doublecmd.sourceforge.io/) - A free cross platform open source file manager with two panels side by side. [![repo][repo.svg]](https://github.com/doublecmd/doublecmd)
 - [Far Manager](https://farmanager.com/) - A program for managing files and archives in Windows operating systems. [![repo][repo.svg]](https://github.com/FarGroup/FarManager) ![open][open.svg]
-- â¤ï¸ [Files](https://files.community/) - A modern file manager. [![repo][repo.svg]](https://github.com/files-community/Files) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NGHP3DX8HDX) ![open][open.svg]
+- ❤️ [Files](https://files.community/) - A modern file manager. [![repo][repo.svg]](https://github.com/files-community/Files) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NGHP3DX8HDX) ![open][open.svg]
 - [FreeCommander](https://freecommander.com/) - An easy-to-use alternative to the standard windows file manager.
 - [Mouzi](https://mouzi.cc/) - A free, privacy-first automatic file organizer that quietly sorts your Downloads folder from the system tray. [![repo][repo.svg]](https://github.com/hsr88/mouzi)
 - [rustyfiles](https://rustyfiles.com/) - A file manager that never waits on the disk. [![repo][repo.svg]](https://github.com/gelenmedya/rustyfiles)
@@ -982,8 +982,8 @@
 ### File Sharing Web Apps
 
 - [Lufi](https://alt.framasoft.org/en/framadrop/) - Anonymous file sharing services with temporary storage. [![repo][repo.svg]](https://framagit.org/fiat-tux/hat-softwares/lufi) ![open][open.svg]
-- â¤ï¸ [Send](https://github.com/timvisee/send) - Simple, private file sharing. ![open][open.svg]
-- â¤ï¸ [Tresorit Send](https://send.tresorit.com) - Send big files up to 5 GB securely.
+- ❤️ [Send](https://github.com/timvisee/send) - Simple, private file sharing. ![open][open.svg]
+- ❤️ [Tresorit Send](https://send.tresorit.com) - Send big files up to 5 GB securely.
 - [Wormhole](https://wormhole.app/) - Simple, private file sharing.
 - [SwissTransfer](https://www.swisstransfer.com) - Send files up to 50 GB free of charge.
 - [pic.infini](https://pic.infini.fr/) - A free and anonymous image hosting service.
@@ -995,15 +995,15 @@
 
 ### LAN File Sharing
 
-- â¤ï¸ OpenSSH - Windows Optional Features. OpenSSH is a complete implementation of the SSH protocol (version 2) for secure remote login, command execution and file transfer.
+- ❤️ OpenSSH - Windows Optional Features. OpenSSH is a complete implementation of the SSH protocol (version 2) for secure remote login, command execution and file transfer.
 - [Flying Carpet](https://github.com/spieglt/FlyingCarpet) - Wireless, encrypted file transfer over automatically configured ad hoc networking. ![open][open.svg]
-- â¤ï¸ [LocalSend](https://localsend.org/) - An open source cross-platform alternative to AirDrop. [![repo][repo.svg]](https://github.com/localsend/localsend) ![open][open.svg]
+- ❤️ [LocalSend](https://localsend.org/) - An open source cross-platform alternative to AirDrop. [![repo][repo.svg]](https://github.com/localsend/localsend) ![open][open.svg]
 - [Photon](https://photondev.netlify.app/) - A cross-platform file-transfer application built using flutter. [![repo][repo.svg]](https://github.com/abhi16180/photon) ![open][open.svg]
 - [Quick Share](https://www.android.com/better-together/quick-share-app/) - With Quick Share, quickly transfer photos, videos, documents, audio files or entire folders between your Android device and Windows desktops and laptops.
 - [SFTPGo](https://sftpgo.com/) - Fully featured and highly configurable SFTP server with optional HTTP/S, FTP/S and WebDAV support. [![repo][repo.svg]](https://github.com/drakkan/sftpgo) ![open][open.svg]
 - [Sharik](https://github.com/marchellodev/sharik) - An open-source, cross-platform solution for sharing files via Wi-Fi or Mobile Hotspot. [![store][store.svg]](https://apps.microsoft.com/store/detail/9NGCLB7JSPR9) ![open][open.svg]
 - [termscp](https://termscp.rs/) - A feature rich terminal UI file transfer and explorer with support for SCP/SFTP/FTP/S3/SMB/WebDAV. [![repo][repo.svg]](https://github.com/veeso/termscp)
-- â¤ï¸ [WinSCP](https://winscp.net/) - A popular free SFTP and FTP client for Windows. [![repo][repo.svg]](https://github.com/winscp/winscp) ![open][open.svg]
+- ❤️ [WinSCP](https://winscp.net/) - A popular free SFTP and FTP client for Windows. [![repo][repo.svg]](https://github.com/winscp/winscp) ![open][open.svg]
 - [Warpinator for Windows](https://github.com/slowscript/warpinator-windows) - Send and receive files across a local network. ![open][open.svg]
 - [copyparty](https://copyparty.eu/) - Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file. [![repo][repo.svg]](https://github.com/9001/copyparty)
 - [miniserve](https://github.com/svenstaro/miniserve) - A CLI tool to serve files and dirs over HTTP. ![open][open.svg]
@@ -1013,9 +1013,9 @@
 - [AlterSend](https://altersend.com/) - Send files directly between devices over the internet - no cloud storage, no size limits. [![repo][repo.svg]](https://github.com/denislupookov/altersend)
 - [DashBeam](https://dashbeam.net/) - Share files nearby and beyond. [![repo][repo.svg]](https://github.com/tonyantony300/dashbeam/)
 - [Magic Wormhole](https://github.com/magic-wormhole/magic-wormhole) - Get things from one computer to another, safely. ![open][open.svg]
-- â¤ï¸ [OnionShare](https://onionshare.org/) - An open source tool that lets you securely and anonymously share files, host websites, and chat with friends using the Tor network. [![repo][repo.svg]](https://github.com/micahflee/onionshare)
+- ❤️ [OnionShare](https://onionshare.org/) - An open source tool that lets you securely and anonymously share files, host websites, and chat with friends using the Tor network. [![repo][repo.svg]](https://github.com/micahflee/onionshare)
 - [RiftShare](https://riftshare.app/) - Easy, Secure, and Free file sharing for everyone. [![repo][repo.svg]](https://github.com/achhabra2/riftshare) [![store][store.svg]](https://apps.microsoft.com/store/detail/riftshare/9P564W951H6N) ![open][open.svg]
-- â¤ï¸ [Rymdport](https://rymdport.github.io/) - A GUI for the Magic Wormhole. [![repo][repo.svg]](https://github.com/Jacalz/rymdport) ![open][open.svg]
+- ❤️ [Rymdport](https://rymdport.github.io/) - A GUI for the Magic Wormhole. [![repo][repo.svg]](https://github.com/Jacalz/rymdport) ![open][open.svg]
 - [croc](https://schollz.com/software/croc6) - A CLI file-transfer tool. [![repo][repo.svg]](https://github.com/schollz/croc) ![open][open.svg]
 
 
@@ -1071,20 +1071,20 @@
 - [Moonlight](https://moonlight-stream.org/) - An open source implementation of NVIDIA's GameStream. [![repo][repo.svg]](https://github.com/moonlight-stream/moonlight-qt) ![open][open.svg]
 - [Sunshine](https://app.lizardbyte.dev/) - Host for Moonlight Streaming Client. [![repo][repo.svg]](https://github.com/LizardByte/Sunshine) ![open][open.svg]
 - [VirtualGamePad](https://kitswas.github.io/VirtualGamePad/) - VirtualGamePad lets you use your Android phone as a gamepad for your Windows and Linux PCs. [![repo][repo.svg]](https://github.com/kitswas/VirtualGamePad)
-- [Hypermouse](https://github.com/Dazfasta/hypermouse) - Give every mouse button a new job â€“ per game, per program.
-- [OpenMouse](https://openmouse.app/) - Browser-based control panel for supported gaming mice â€” change DPI, polling rate, and sensor settings without installing a driver. [![repo][repo.svg]](https://github.com/OpenMouse-Project/openmouse)
+- [Hypermouse](https://github.com/Dazfasta/hypermouse) - Give every mouse button a new job – per game, per program.
+- [OpenMouse](https://openmouse.app/) - Browser-based control panel for supported gaming mice — change DPI, polling rate, and sensor settings without installing a driver. [![repo][repo.svg]](https://github.com/OpenMouse-Project/openmouse)
 
 ## Graphics
 
 ### 2D and 3D
 
-- â¤ï¸ [Enve](https://maurycyliebner.github.io/) - Open-source 2D animation software. [![repo][repo.svg]](https://github.com/MaurycyLiebner/enve) ![open][open.svg]
-- â¤ï¸ [OpenToonz](https://opentoonz.github.io/) - An open-source full-featured 2D animation creation software. [![repo][repo.svg]](https://github.com/opentoonz/opentoonz)
+- ❤️ [Enve](https://maurycyliebner.github.io/) - Open-source 2D animation software. [![repo][repo.svg]](https://github.com/MaurycyLiebner/enve) ![open][open.svg]
+- ❤️ [OpenToonz](https://opentoonz.github.io/) - An open-source full-featured 2D animation creation software. [![repo][repo.svg]](https://github.com/opentoonz/opentoonz)
 - [Pencil2D](http://pencil2d.org/) - An easy, intuitive tool to make 2D hand-drawn animations. [![repo][repo.svg]](https://github.com/pencil2d/pencil) ![open][open.svg]
 - [Seamly2D](https://github.com/FashionFreedom/Seamly2D) - Open source patternmaking software. ![open][open.svg]
-- â¤ï¸ [Synfig Studio](https://synfig.org/) - A free and open-source 2D animation software. [![repo][repo.svg]](https://github.com/synfig/synfig) ![open][open.svg]
+- ❤️ [Synfig Studio](https://synfig.org/) - A free and open-source 2D animation software. [![repo][repo.svg]](https://github.com/synfig/synfig) ![open][open.svg]
 - [Wick Editor](https://www.wickeditor.com/) - A free and open-source tool for creating games, animations and everything in-between! [![repo][repo.svg]](https://github.com/wicklets/wick-editor) ![open][open.svg]
-- â¤ï¸ [Blender](https://www.blender.org/) - Free and Open Source 3D creation suite. [![repo][repo.svg]](https://developer.blender.org/diffusion/) [![store][store.svg]](https://apps.microsoft.com/store/detail/9PP3C07GTVRH) ![open][open.svg]
+- ❤️ [Blender](https://www.blender.org/) - Free and Open Source 3D creation suite. [![repo][repo.svg]](https://developer.blender.org/diffusion/) [![store][store.svg]](https://apps.microsoft.com/store/detail/9PP3C07GTVRH) ![open][open.svg]
 - [Blockbench](https://www.blockbench.net/) - A low poly 3D model editor. [![repo][repo.svg]](https://github.com/JannisX11/blockbench) ![open][open.svg]
 - [F3D](https://f3d.app/) - A fast and minimalist 3D viewer. [![repo][repo.svg]](https://github.com/f3d-app/f3d) ![open][open.svg]
 - [FreeCAD](https://www.freecadweb.org/) - An open-source parametric 3D modeler made primarily to design real-life objects of any size. [![repo][repo.svg]](https://github.com/FreeCAD/FreeCAD) ![open][open.svg]
@@ -1118,8 +1118,8 @@
 - [AutoDraw](https://www.autodraw.com/) - An intuitive drawing tool for everyone.
 - [Drawpile](https://drawpile.net/) - A collaborative drawing program. [![repo][repo.svg]](https://github.com/drawpile/Drawpile) ![open][open.svg]
 - [FotoSketcher](https://fotosketcher.com/) - Turn your photos into beautiful paintings, sketches or drawings in seconds.
-- â¤ï¸ [Inkscape](https://inkscape.org/) - A free and open-source vector graphics editor. [![repo][repo.svg]](https://gitlab.com/inkscape/inkscape) [![store][store.svg]](https://apps.microsoft.com/store/detail/9PD9BHGLFC7H) ![open][open.svg]
-- â¤ï¸ [Krita](https://www.krita.org/) - A free and open source digital painting application. [![repo][repo.svg]](https://github.com/KDE/krita)
+- ❤️ [Inkscape](https://inkscape.org/) - A free and open-source vector graphics editor. [![repo][repo.svg]](https://gitlab.com/inkscape/inkscape) [![store][store.svg]](https://apps.microsoft.com/store/detail/9PD9BHGLFC7H) ![open][open.svg]
+- ❤️ [Krita](https://www.krita.org/) - A free and open source digital painting application. [![repo][repo.svg]](https://github.com/KDE/krita)
 - [Milton](https://www.miltonpaint.com/) - A free and open-source infinite canvas paint program. [![repo][repo.svg]](https://github.com/serge-rgb/milton) ![open][open.svg]
 - [Pinta](https://www.pinta-project.com/) - A free, open source program for drawing and image editing. [![repo][repo.svg]](https://github.com/PintaProject/Pinta)
 - [tldraw](https://tldraw.com/) - A tiny little drawing app. [![repo][repo.svg]](https://github.com/tldraw/tldraw) ![open][open.svg]
@@ -1128,40 +1128,40 @@
 
 - [Converseen](https://converseen.fasterland.net/) - A batch image converter and resizer. [![repo][repo.svg]](https://github.com/Faster3ck/Converseen) ![open][open.svg]
 - [FerrumPix](https://ferrumpix.app/) - A desktop photo management and editing application for Linux, Windows and macOS. [![repo][repo.svg]](https://github.com/Bitpainter75/FerrumPix)
-- â¤ï¸ [GIMP](https://www.gimp.org/) - A cross-platform image editor. [![repo][repo.svg]](https://gitlab.gnome.org/GNOME/gimp) [![store][store.svg]](https://apps.microsoft.com/detail/9pnsjclxdz0v) ![open][open.svg]
-- â¤ï¸ [PhotoGIMP](https://github.com/Diolinux/PhotoGIMP) - A patch for optimizing GIMP 2.10+ for Adobe Photoshop users. ![open][open.svg]
+- ❤️ [GIMP](https://www.gimp.org/) - A cross-platform image editor. [![repo][repo.svg]](https://gitlab.gnome.org/GNOME/gimp) [![store][store.svg]](https://apps.microsoft.com/detail/9pnsjclxdz0v) ![open][open.svg]
+- ❤️ [PhotoGIMP](https://github.com/Diolinux/PhotoGIMP) - A patch for optimizing GIMP 2.10+ for Adobe Photoshop users. ![open][open.svg]
 - [ImageMagick](https://imagemagick.org/) - A software suite to create, edit, and compose bitmap images. [![repo][repo.svg]](https://github.com/ImageMagick/ImageMagick)
-- â¤ï¸ [Paint.NET](https://www.getpaint.net/) - Free image and photo editing software.
+- ❤️ [Paint.NET](https://www.getpaint.net/) - Free image and photo editing software.
 - [PhotoDemon](https://photodemon.org/) - A portable photo editor. [![repo][repo.svg]](https://github.com/tannerhelland/PhotoDemon)
 - [Pixelitor](https://pixelitor.sourceforge.io/) - A desktop image editor. [![repo][repo.svg]](https://github.com/lbalazscs/Pixelitor) ![open][open.svg]
 - [miniPaint](http://viliusle.github.io/miniPaint/) - Online image editor lets you create, edit images using HTML5 technologies. [![repo][repo.svg]](https://github.com/viliusle/miniPaint)
-- â¤ï¸ [Photopea](https://www.photopea.com/) - Online photo editor.
+- ❤️ [Photopea](https://www.photopea.com/) - Online photo editor.
 - [Siril](https://siril.org/) - The Siril image processing software for amateur astronomy. [![repo][repo.svg]](https://gitlab.com/free-astro/siril) ![open][open.svg]
 - [Xpano](https://krupkat.github.io/xpano/) - ![open][open.svg]Automated photo stiching tool. [![repo][repo.svg]](https://github.com/krupkat/xpano) [![store][store.svg]](https://apps.microsoft.com/store/detail/9PGQ5X33L0SC) ![open][open.svg]
-- â¤ï¸ [darktable](https://www.darktable.org/) - An open source photography workflow application and raw developer. [![repo][repo.svg]](https://github.com/darktable-org/darktable) ![open][open.svg]
-- â¤ï¸ [digiKam](https://www.digikam.org/) - An advanced digital photo management application. [![repo][repo.svg]](https://github.com/KDE/digikam)
+- ❤️ [darktable](https://www.darktable.org/) - An open source photography workflow application and raw developer. [![repo][repo.svg]](https://github.com/darktable-org/darktable) ![open][open.svg]
+- ❤️ [digiKam](https://www.digikam.org/) - An advanced digital photo management application. [![repo][repo.svg]](https://github.com/KDE/digikam)
 - [Filmulator](https://filmulator.org/) - Simplified raw editing with the power of film. [![repo][repo.svg]](https://github.com/CarVac/filmulator-gui) ![open][open.svg]
 - [RapidRAW](https://getrapidraw.com/) - A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind. [![repo][repo.svg]](https://github.com/CyberTimon/RapidRAW)
-- â¤ï¸ [RawTherapee](http://rawtherapee.com/) - A powerful cross-platform raw photo processing program. [![repo][repo.svg]](https://github.com/Beep6581/RawTherapee) ![open][open.svg]
+- ❤️ [RawTherapee](http://rawtherapee.com/) - A powerful cross-platform raw photo processing program. [![repo][repo.svg]](https://github.com/Beep6581/RawTherapee) ![open][open.svg]
 
 ### Image Optimizers
 
 - [Caesium Image Compressor](https://caesium.app/) - An image compression web app.
 - [Caesium](https://saerasoft.com/caesium) - A cross-platform image compression software. [![repo][repo.svg]](https://github.com/Lymphatus/caesium-image-compressor) ![open][open.svg]
 - [CompressO](http://compresso.codeforreal.com/) - Convert any video/image/audio into a tiny size. [![repo][repo.svg]](https://github.com/codeforreal1/compressO)
-- â¤ï¸ [Imagine](https://github.com/meowtec/Imagine) - A desktop app for compression of PNG and JPEG, with a modern and friendly UI. ![open][open.svg]
+- ❤️ [Imagine](https://github.com/meowtec/Imagine) - A desktop app for compression of PNG and JPEG, with a modern and friendly UI. ![open][open.svg]
 - [MAZANOKE](https://mazanoke.com/) - A self-hosted local image optimizer that runs in your browser. [![repo][repo.svg]](https://github.com/civilblur/mazanoke) ![open][open.svg]
-- â¤ï¸ [Squoosh](https://squoosh.app/) - An image compression web app that reduces image sizes through numerous formats. [![repo][repo.svg]](https://github.com/GoogleChromeLabs/squoosh) ![open][open.svg]
+- ❤️ [Squoosh](https://squoosh.app/) - An image compression web app that reduces image sizes through numerous formats. [![repo][repo.svg]](https://github.com/GoogleChromeLabs/squoosh) ![open][open.svg]
 
 ### Image Viewers
 
-- â¤ï¸ [FastStone Image Viewer](https://www.faststone.org/FSViewerDetail.htm) - A fast, stable, user-friendly image browser, converter and editor.
+- ❤️ [FastStone Image Viewer](https://www.faststone.org/FSViewerDetail.htm) - A fast, stable, user-friendly image browser, converter and editor.
 - [Fly Photos](https://github.com/riyasy/FlyPhotos) - A blazing fast ultra-light photo viewer replacement for Windows. Works similar to Picasa Photo Viewer.
-- â¤ï¸ [ImageGlass](https://imageglass.org/) - A lightweight, versatile image viewer. [![repo][repo.svg]](https://github.com/d2phap/ImageGlass) ![open][open.svg]
-- â¤ï¸ [IrfanView](https://www.irfanview.com/) - A very fast, compact and innovative FREEWARE image viewer/converter. [![store][store.svg]](https://apps.microsoft.com/store/detail/9PJZ3BTL5PV6)
+- ❤️ [ImageGlass](https://imageglass.org/) - A lightweight, versatile image viewer. [![repo][repo.svg]](https://github.com/d2phap/ImageGlass) ![open][open.svg]
+- ❤️ [IrfanView](https://www.irfanview.com/) - A very fast, compact and innovative FREEWARE image viewer/converter. [![store][store.svg]](https://apps.microsoft.com/store/detail/9PJZ3BTL5PV6)
 - [JPEGView](https://github.com/sylikc/jpegview) - A lean, fast and highly configurable viewer/editor for JPEG, BMP, PNG, WEBP, TGA, GIF and TIFF images with a minimal GUI. ![open][open.svg]
 - [NeeView](https://bitbucket.org/neelabo/neeview) - A Free and Open Source, modern and powerful image viewer and a manga/comic reader. [![store][store.svg]](https://apps.microsoft.com/store/detail/9P24Z53HC1JR) ![open][open.svg]
-- â¤ï¸ [nomacs](https://nomacs.org/) - A free, open source image viewer. [![repo][repo.svg]](https://github.com/nomacs/nomacs) ![open][open.svg]
+- ❤️ [nomacs](https://nomacs.org/) - A free, open source image viewer. [![repo][repo.svg]](https://github.com/nomacs/nomacs) ![open][open.svg]
 - [qimgv](https://github.com/easymodo/qimgv) - Image viewer. Fast, easy to use. ![open][open.svg]
 - [Quick Picture Viewer](https://moduleart.github.io/quick-picture-viewer) - Lightweight, versatile desktop image viewer. [![repo][repo.svg]](https://github.com/ModuleArt/quick-picture-viewer) [![store][store.svg]](https://apps.microsoft.com/store/detail/9PJQQRXSVWR1) ![open][open.svg]
 - [qView](https://interversehq.com/qview/) - Practical and minimal image viewer. [![repo][repo.svg]](https://github.com/jurplel/qView) ![open][open.svg]
@@ -1173,7 +1173,7 @@
 - [NAPS2](https://www.naps2.com/) - Scan documents to PDF and more, as simply as possible. [![repo][repo.svg]](https://github.com/cyanfish/naps2) ![open][open.svg]
 - [NormCap](https://dynobo.github.io/normcap/) - OCR powered screen-capture tool to capture information instead of images. [![repo][repo.svg]](https://github.com/dynobo/normcap/)
 - [Paperwork](https://openpaper.work/) - Paperwork is a personal document manager. It manages scanned documents and PDFs. [![repo][repo.svg]](https://gitlab.gnome.org/World/OpenPaperwork/paperwork) ![open][open.svg]
-- â¤ï¸ [Text Grab](https://github.com/TheJoeFin/Text-Grab) - A quick app to grab any on screen text using the Optical Character Recognition (OCR) built into Windows 10. ![open][open.svg]
+- ❤️ [Text Grab](https://github.com/TheJoeFin/Text-Grab) - A quick app to grab any on screen text using the Optical Character Recognition (OCR) built into Windows 10. ![open][open.svg]
 
 ### Pixel Editors
 
@@ -1185,28 +1185,28 @@
 
 ### Screen Annotation Tools
 
-- â¤ï¸ [gInk](https://github.com/geovens/gInk) - An easy to use on-screen annotation software inspired by Epic Pen. ![open][open.svg]
+- ❤️ [gInk](https://github.com/geovens/gInk) - An easy to use on-screen annotation software inspired by Epic Pen. ![open][open.svg]
 - [LiveDraw](https://github.com/antfu/live-draw) - A tool allows you to draw on screen real-time. ![open][open.svg]
 - [Pensela](https://github.com/weiameili/Pensela) - The Swiss Army Knife of Screen Annotation Tools.
 
 ### Screen Recorders
 
-- â¤ï¸ [Fluent Screen Recorder](https://github.com/MarcAnt01/Fluent-Screen-Recorder) - A simple screen recorder built with UWP and featuring Fluent Design. [![store][store.svg]](https://apps.microsoft.com/store/detail/9MWV79XLFQH7) ![open][open.svg]
+- ❤️ [Fluent Screen Recorder](https://github.com/MarcAnt01/Fluent-Screen-Recorder) - A simple screen recorder built with UWP and featuring Fluent Design. [![store][store.svg]](https://apps.microsoft.com/store/detail/9MWV79XLFQH7) ![open][open.svg]
 - [Mimik](https://mimik.westpoint.io/) - A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots. [![repo][repo.svg]](https://github.com/westpoint-io/mimik)
-- â¤ï¸ [OBS Studio](https://obsproject.com/) - Free and open source software for live streaming and screen recording. [![repo][repo.svg]](https://github.com/obsproject/obs-studio) [![store][store.svg]](https://apps.microsoft.com/store/detail/obs-studio/XPFFH613W8V6LV) ![open][open.svg]
+- ❤️ [OBS Studio](https://obsproject.com/) - Free and open source software for live streaming and screen recording. [![repo][repo.svg]](https://github.com/obsproject/obs-studio) [![store][store.svg]](https://apps.microsoft.com/store/detail/obs-studio/XPFFH613W8V6LV) ![open][open.svg]
 - [OpenScreen](https://getopenscreen.com/) - A free, open-source desktop app for recording your screen and turning the result into polished product demos and walkthroughs. [![repo][repo.svg]](https://github.com/getopenscreen/openscreen) [![store][store.svg]](https://apps.microsoft.com/detail/9MXQ1HQJL5G5)
 - [ScreenArc](https://github.com/tamnguyenvan/screenarc) - Cross-platform screen recorder & editor with automatic cinematic zooms, mouse tracking, and effortless video creation.
 - [ScreenREC](https://screen-rec.vercel.app/) - A really simple web screen recorder. [![repo][repo.svg]](https://github.com/heysagnik/screenREC) ![open][open.svg]
-- â¤ï¸ [ScreenToGif](https://www.screentogif.com/) - Screen, webcam, and board recorder with an integrated editor. [![repo][repo.svg]](https://github.com/NickeManarin/ScreenToGif/) [![store][store.svg]](https://apps.microsoft.com/store/detail/9N3SQK8PDS8G) ![open][open.svg]
-- â¤ï¸ [ShareX](https://getsharex.com/) - A free and open source program that lets you capture or record any area of your screen and share it with a single press of a key. [![repo][repo.svg]](https://github.com/ShareX/ShareX) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NBLGGH4Z1SP) ![open][open.svg]
+- ❤️ [ScreenToGif](https://www.screentogif.com/) - Screen, webcam, and board recorder with an integrated editor. [![repo][repo.svg]](https://github.com/NickeManarin/ScreenToGif/) [![store][store.svg]](https://apps.microsoft.com/store/detail/9N3SQK8PDS8G) ![open][open.svg]
+- ❤️ [ShareX](https://getsharex.com/) - A free and open source program that lets you capture or record any area of your screen and share it with a single press of a key. [![repo][repo.svg]](https://github.com/ShareX/ShareX) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NBLGGH4Z1SP) ![open][open.svg]
 - [Streamlabs](https://streamlabs.com/) - Free and open source streaming software built on OBS and Electron. [![repo][repo.svg]](https://github.com/stream-labs/streamlabs-obs) ![open][open.svg]
 
 ### Screenshot
 
-- â¤ï¸ [Flameshot](https://flameshot.org/) - Powerful yet simple to use screenshot software. [![repo][repo.svg]](https://github.com/flameshot-org/flameshot) ![open][open.svg]
-- â¤ï¸ [Greenshot](https://getgreenshot.org/) - A light-weight screenshot software tool. [![repo][repo.svg]](https://github.com/greenshot/greenshot) ![open][open.svg]
+- ❤️ [Flameshot](https://flameshot.org/) - Powerful yet simple to use screenshot software. [![repo][repo.svg]](https://github.com/flameshot-org/flameshot) ![open][open.svg]
+- ❤️ [Greenshot](https://getgreenshot.org/) - A light-weight screenshot software tool. [![repo][repo.svg]](https://github.com/greenshot/greenshot) ![open][open.svg]
 - [Ksnip](https://github.com/ksnip/ksnip) - A Qt-based cross-platform screenshot tool that provides many annotation features for your screenshots. ![open][open.svg]
-- â¤ï¸ [Snipaste](https://www.snipaste.com/) - A simple but powerful snipping tool. [![store][store.svg]](https://apps.microsoft.com/store/detail/9P1WXPKB68KX)
+- ❤️ [Snipaste](https://www.snipaste.com/) - A simple but powerful snipping tool. [![store][store.svg]](https://apps.microsoft.com/store/detail/9P1WXPKB68KX)
 - [gifcap](https://gifcap.dev/) - Capture your screen to a GIF in your browser. [![repo][repo.svg]](https://github.com/joaomoreno/gifcap) ![open][open.svg]
 - [LICEcap](https://www.cockos.com/licecap/) - LICEcap simple animated screen capture tool for Windows (gif recorder). [![repo][repo.svg]](https://github.com/justinfrankel/licecap)
 
@@ -1225,8 +1225,8 @@
 
 ### Whiteboards
 
-- â¤ï¸ [Excalidraw](https://excalidraw.com/) - Virtual whiteboard for sketching hand-drawn like diagrams. [![repo][repo.svg]](https://github.com/excalidraw/excalidraw) ![open][open.svg]
-- â¤ï¸ [OpenBoard](https://openboard.ch/) - A cross-platform interactive whiteboard application intended for use in a classroom setting. [![repo][repo.svg]](https://github.com/OpenBoard-org/OpenBoard) ![open][open.svg]
+- ❤️ [Excalidraw](https://excalidraw.com/) - Virtual whiteboard for sketching hand-drawn like diagrams. [![repo][repo.svg]](https://github.com/excalidraw/excalidraw) ![open][open.svg]
+- ❤️ [OpenBoard](https://openboard.ch/) - A cross-platform interactive whiteboard application intended for use in a classroom setting. [![repo][repo.svg]](https://github.com/OpenBoard-org/OpenBoard) ![open][open.svg]
 - [WBO](https://wbo.ophir.dev/) - Online collaborative Whiteboard that is simple, free, easy to use and to deploy. [![repo][repo.svg]](https://github.com/lovasoa/whitebophir) ![open][open.svg]
 
 ### Others
@@ -1269,10 +1269,10 @@
 - [Fiddler](https://www.telerik.com/fiddler) - A Web Debugging Proxy which logs all HTTP(S) traffic between your computer and the Internet.
 - [GlassWire](https://www.glasswire.com/) - A network security monitoring tool and analyzer.
 - [gping](https://github.com/orf/gping) - Ping, but with a graph.
-- â¤ï¸ [NETworkManager](https://borntoberoot.net/NETworkManager/) - A powerful tool for managing networks and troubleshoot network problems. [![repo][repo.svg]](https://github.com/BornToBeRoot/NETworkManager) ![open][open.svg]
+- ❤️ [NETworkManager](https://borntoberoot.net/NETworkManager/) - A powerful tool for managing networks and troubleshoot network problems. [![repo][repo.svg]](https://github.com/BornToBeRoot/NETworkManager) ![open][open.svg]
 - [Sniffnet](https://sniffnet.net/) - Comfortably monitor your Internet traffic. [![repo][repo.svg]](https://github.com/GyulyVGC/sniffnet) ![open][open.svg]
 - [bettercap](https://www.bettercap.org/) - The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks. [![repo][repo.svg]](https://github.com/bettercap/bettercap)
-- [Wireshark](https://www.wireshark.org/) - The worldâ€™s foremost and widely-used network protocol analyzer. [![repo][repo.svg]](https://gitlab.com/wireshark/wireshark) ![open][open.svg]
+- [Wireshark](https://www.wireshark.org/) - The world’s foremost and widely-used network protocol analyzer. [![repo][repo.svg]](https://gitlab.com/wireshark/wireshark) ![open][open.svg]
 - [Vernet](https://vernet-app.web.app/) - Cross platform network analysis and monitoring tool. [![repo][repo.svg]](https://github.com/osociety/vernet)
 - [OpenNetMeter](https://opennetmeter.com/) - A simple program to monitor your network/data usage. [![repo][repo.svg]](https://github.com/Ashfaaq18/OpenNetMeter) [![store][store.svg]](https://apps.microsoft.com/detail/9NT6DDJJ8D4W) ![open][open.svg]
 - [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) - A network monitoring suspension window software on Windows platform.
@@ -1285,7 +1285,7 @@
 - Quick Assist - A new app in Windows 10 that enables you to receive or provide assistance over a remote connection.
 - [QtScrcpy](https://github.com/barry-ran/QtScrcpy) - Android real-time display control software. ![open][open.svg]
 - [RustDesk](https://rustdesk.com/) - Yet another remote desktop software. [![repo][repo.svg]](https://github.com/rustdesk/rustdesk) ![open][open.svg]
-- â¤ï¸ [scrcpy](https://github.com/Genymobile/scrcpy) - Display and control your Android device. ![open][open.svg]
+- ❤️ [scrcpy](https://github.com/Genymobile/scrcpy) - Display and control your Android device. ![open][open.svg]
 - [TigerVNC](https://tigervnc.org/) - A free remote desktop software server and client application. [![repo][repo.svg]](https://github.com/TigerVNC/tigervnc) ![open][open.svg]
 - [TightVNC](https://www.tightvnc.com/) - A free remote desktop application.
 - [mRemoteNG](https://mremoteng.org/) - An open source, multi-protocol, tabbed remote connections manager. [![repo][repo.svg]](https://github.com/mRemoteNG/mRemoteNG) ![open][open.svg]
@@ -1298,11 +1298,11 @@
 - [Bananas Screen Sharing](https://getbananas.net/) - A simple and easy-to-use screen sharing tool for Mac, Windows, and Linux. [![repo][repo.svg]](https://github.com/mistweaverco/bananas) ![open][open.svg]
 - [Deskreen](https://deskreen.com/) - A desktop app that turns any device with a web browser into a secondary screen for your computer over WiFi. [![repo][repo.svg]](https://github.com/pavlobu/deskreen) ![open][open.svg]
 - [Screego](https://app.screego.net/) - Screego allows you to share your screen with good quality and low latency. [![repo][repo.svg]](https://github.com/screego/server) ![open][open.svg]
-- â¤ï¸ [ScreenTask](https://screentask.me/) - Share your screen across local devices without internet. [![repo][repo.svg]](https://github.com/EslaMx7/ScreenTask)
+- ❤️ [ScreenTask](https://screentask.me/) - Share your screen across local devices without internet. [![repo][repo.svg]](https://github.com/EslaMx7/ScreenTask)
 
 ### Virtual LAN
 
-- [NetBird](https://netbird.io/) - Connect your devices into a secure WireGuardÂ®-based overlay network with SSO, MFA and granular access controls. [![repo][repo.svg]](https://github.com/netbirdio/netbird)
+- [NetBird](https://netbird.io/) - Connect your devices into a secure WireGuard®-based overlay network with SSO, MFA and granular access controls. [![repo][repo.svg]](https://github.com/netbirdio/netbird)
 - [Tailscale](https://tailscale.com/) - A mesh VPN alternative that makes it easy to connect your devices. [![repo][repo.svg]](https://github.com/tailscale/tailscale)
 - [ZeroTier](https://www.zerotier.com/) - A smart programmable Ethernet switch for planet Earth. [![repo][repo.svg]](https://github.com/zerotier/ZeroTierOne)
 
@@ -1311,14 +1311,14 @@
 - [Docker](https://www.docker.com/) - Enterprise-focused container platform for building, sharing, and running any application. [![repo][repo.svg]](https://github.com/docker/for-win)
 - [Podman](https://podman.io/) - A tool for managing OCI containers and pods. [![repo][repo.svg]](https://github.com/containers/podman) ![open][open.svg]
 - [App Sandbox](https://appsandbox.io/) - A virtual machine app for Windows and macOS that's focused on performance and ease of use. [![repo][repo.svg]](https://github.com/jamesstringer90/appsandbox)
-- â¤ï¸ Hyper-V - Hyper-V is Microsoft's hardware virtualization product.
-- â¤ï¸ [VirtualBox](https://www.virtualbox.org/) - A powerful x86 and AMD64/Intel64 virtualization product for enterprise as well as home use.
+- ❤️ Hyper-V - Hyper-V is Microsoft's hardware virtualization product.
+- ❤️ [VirtualBox](https://www.virtualbox.org/) - A powerful x86 and AMD64/Intel64 virtualization product for enterprise as well as home use.
 - WSA - Windows Subsystem for Android.
 - [wsa_pacman](https://github.com/alesimula/wsa_pacman) - A GUI package manager and package installer for Windows Subsystem for Android. ![open][open.svg]
-- â¤ï¸ WSL - Windows Subsystem for Linux.
+- ❤️ WSL - Windows Subsystem for Linux.
 - [WSM](https://github.com/mxhm11cr/WSM) - Run Mac apps on Windows in separate windows or use the full desktop in Mac mode.
-- â¤ï¸ [Sandboxie](https://sandboxie-plus.com/) - A sandbox-based isolation software for 32-bit and 64-bit Windows NT-based operating systems. [![repo][repo.svg]](https://github.com/sandboxie-plus/Sandboxie) ![open][open.svg]
-- â¤ï¸ Windows Sandbox - Windows Sandbox provides a lightweight desktop environment to safely run applications in isolation.
+- ❤️ [Sandboxie](https://sandboxie-plus.com/) - A sandbox-based isolation software for 32-bit and 64-bit Windows NT-based operating systems. [![repo][repo.svg]](https://github.com/sandboxie-plus/Sandboxie) ![open][open.svg]
+- ❤️ Windows Sandbox - Windows Sandbox provides a lightweight desktop environment to safely run applications in isolation.
 
 ### Others
 
@@ -1333,7 +1333,7 @@
 
 ### App Discovery Services
 
-- â¤ï¸ [AlternativeTo](https://alternativeto.net/) - A website which lists alternatives to web-based software, desktop computer software, and mobile apps.
+- ❤️ [AlternativeTo](https://alternativeto.net/) - A website which lists alternatives to web-based software, desktop computer software, and mobile apps.
 - [Product Hunt](https://www.producthunt.com/) - A website that lets users share and discover new products.
 
 ### Privacy and Security Guides
@@ -1345,13 +1345,13 @@
 - [JustDeleteMe](https://justdeleteme.xyz/) - A directory of direct links to delete your account from web services. [![repo][repo.svg]](https://github.com/jdm-contrib/jdm)
 - [Personal Security Checklist](https://security-list.js.org/) - A curated checklist of 300+ tips for protecting digital security and privacy. [![repo][repo.svg]](https://github.com/Lissy93/personal-security-checklist)
 - [PRISM Break](https://prism-break.org/) - Privacy/security-oriented software recommendations. [![repo][repo.svg]](https://gitlab.com/prism-break/prism-break)
-- â¤ï¸ [Privacy Guides](https://privacyguides.org/) - Protect your data against global mass surveillance programs. [![repo][repo.svg]](https://github.com/privacyguides/privacyguides.org)
+- ❤️ [Privacy Guides](https://privacyguides.org/) - Protect your data against global mass surveillance programs. [![repo][repo.svg]](https://github.com/privacyguides/privacyguides.org)
 
 ### Search Engines
 
 - [Brave Search](https://search.brave.com/) - The user-first and privacy-focused search engine that uses its own index making it an independent search engine.
 - [DuckDuckGo](https://duckduckgo.com/) - The search engine that doesn't track you.
-- â¤ï¸ [SearXNG](https://docs.searxng.org/) - Privacy-respecting metasearch engine. [![repo][repo.svg]](https://github.com/searxng/searxng) ![open][open.svg]
+- ❤️ [SearXNG](https://docs.searxng.org/) - Privacy-respecting metasearch engine. [![repo][repo.svg]](https://github.com/searxng/searxng) ![open][open.svg]
 - [Whoogle Search](https://pypi.org/project/whoogle-search/) - A self-hosted, ad-free, privacy-respecting metasearch engine. [![repo][repo.svg]](https://github.com/benbusby/whoogle-search) ![open][open.svg]
 
 ### Secret Sharing
@@ -1371,31 +1371,31 @@
 ### URL Shorteners
 
 - [anon.to](https://anon.to/) - An anonymous URL redirector and shortener. [![repo][repo.svg]](https://github.com/bhutanio/anon.to) ![open][open.svg]
-- â¤ï¸ [Kutt](https://kutt.it) - A modern URL shortener with support for custom domains. [![repo][repo.svg]](https://github.com/thedevs-network/kutt) ![open][open.svg]
+- ❤️ [Kutt](https://kutt.it) - A modern URL shortener with support for custom domains. [![repo][repo.svg]](https://github.com/thedevs-network/kutt) ![open][open.svg]
 - [Lstu](https://lstu.fr/) - A nice and open source url shortener. [![repo][repo.svg]](https://framagit.org/fiat-tux/hat-softwares/lstu) ![open][open.svg]
 - [MagLit](https://maglit.me/) - Privacy Respecting Encrypted Link Shortener with Password Protection and Torrent Magnet Links support. [![repo][repo.svg]](https://github.com/NayamAmarshe/MagLit) ![open][open.svg]
 - [ZWS](https://zws.im/) - Shorten URLs using invisible spaces. [![repo][repo.svg]](https://github.com/zws-im/zws) ![open][open.svg]
 
 ### Others
 
-- [adminForge](https://adminforge.de/) - With adminForge we offer free, privacy-friendly alternatives to well-known services â€“ without tracking or ads.
-- â¤ï¸ [Disroot](https://disroot.org/) - A platform providing online services based on principles of freedom, privacy, federation and decentralization.
+- [adminForge](https://adminforge.de/) - With adminForge we offer free, privacy-friendly alternatives to well-known services – without tracking or ads.
+- ❤️ [Disroot](https://disroot.org/) - A platform providing online services based on principles of freedom, privacy, federation and decentralization.
 - [Framasoft](https://framasoft.org) - A not-for-profit popular educational organization.
 - [Hugging Face](https://huggingface.co/) - An online community dedicated to advancing AI and democratizing good machine learning
 - [switching.software](https://switching.software/) - Ethical, easy-to-use and privacy-conscious alternatives to well-known software.
 - [Opensource.Builders](https://opensource.builders/) - A website to find and request open-source alternatives to popular software you already use. [![repo][repo.svg]](https://github.com/junaid33/opensource.builders) ![open][open.svg]
-- â¤ï¸ [Mostly Free Resources for Almost Everyone](https://github.com/chasedooley/mostly-free-resources-for-almost-everyone) - A list of mostly free resources for almost anyone.
+- ❤️ [Mostly Free Resources for Almost Everyone](https://github.com/chasedooley/mostly-free-resources-for-almost-everyone) - A list of mostly free resources for almost anyone.
 - [Awesome Piracy](https://github.com/Igglybuff/awesome-piracy) - A curated list of awesome warez and piracy links.
 - [Piracy Index](https://piracy.vercel.app/) - This website is a collection of the best digital piracy resources. [![repo][repo.svg]](https://gitlab.com/piracy/piracy) ![open][open.svg]
 - [degoogle](https://tycrek.github.io/degoogle/) - A huge list of alternatives to Google products. [![repo][repo.svg]](https://github.com/tycrek/degoogle)
 - [Awesome Fediverse](https://github.com/emilebosch/awesome-fediverse) - A curated, collaborative list of awesome Fediverse resources.
 - [delightful fediverse apps](https://codeberg.org/fediverse/delightful-fediverse-apps) - A curated list of server applications with support for the ActivityPub protocol (Fediverse network) and related standards.
-- â¤ï¸ [Awesome-Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - A list of Free Software network services and web applications which can be hosted on your own servers.
+- ❤️ [Awesome-Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - A list of Free Software network services and web applications which can be hosted on your own servers.
 
 ## Personal Finance
 
 - [Actual](https://actualbudget.org/) - A local-first personal finance app. [![repo][repo.svg]](https://github.com/actualbudget/actual) ![open][open.svg]
-- â¤ï¸ [GnuCash](http://www.gnucash.org/) - A personal and small-business finance manager. [![repo][repo.svg]](https://github.com/Gnucash/gnucash) ![open][open.svg]
+- ❤️ [GnuCash](http://www.gnucash.org/) - A personal and small-business finance manager. [![repo][repo.svg]](https://github.com/Gnucash/gnucash) ![open][open.svg]
 - [HomeBank](http://homebank.free.fr/en/) - Free personal finance software, money management for everyone. [![repo][repo.svg]](https://launchpad.net/homebank)
 - [KMyMoney](https://kmymoney.org/) - A cross-platform personal finance manager.
 - [Money Manager Ex](http://moneymanagerex.org/) - A free, open-source, cross-platform, easy-to-use personal finance software. [![repo][repo.svg]](https://github.com/moneymanagerex/moneymanagerex) ![open][open.svg]
@@ -1426,7 +1426,7 @@
 - [Aerial](https://github.com/OrangeJedi/Aerial) - Apple TV screen saver for Windows. ![open][open.svg]
 - [AlbumPaper](https://github.com/jac0b-w/AlbumPaper) - An app for Windows that will change your desktop wallpaper to the album art of the song you are listening to. ![open][open.svg]
 - [AutoWall](https://github.com/SegoCode/AutoWall) - Live wallpapers on Windows 10/11 using open-source wallpaper engine. ![open][open.svg]
-- â¤ï¸ [Lively Wallpaper](https://rocksdanister.com/lively) - Free and open-source software that allows users to set animated desktop wallpapers and screensavers. [![repo][repo.svg]](https://github.com/rocksdanister/lively) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NTM2QC6QWS7) ![open][open.svg]
+- ❤️ [Lively Wallpaper](https://rocksdanister.com/lively) - Free and open-source software that allows users to set animated desktop wallpapers and screensavers. [![repo][repo.svg]](https://github.com/rocksdanister/lively) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NTM2QC6QWS7) ![open][open.svg]
 - [ScreenPlay](https://screen-play.app/) - Modern, Cross Plattform, Live Wallpaper, Widgets and AppDrawer! [![repo][repo.svg]](https://gitlab.com/kelteseth/ScreenPlay) ![open][open.svg]
 - [SpaceEye](https://github.com/KYDronePilot/SpaceEye) - Make live satellite imagery your desktop background with SpaceEye. ![open][open.svg]
 - [Superpaper](https://github.com/hhannine/superpaper) - A cross-platform multi monitor wallpaper manager. ![open][open.svg]
@@ -1443,7 +1443,7 @@
 - [Mica for Everyone](https://github.com/MicaForEveryone/MicaForEveryone) - A tool to enable backdrop effect on titlebar of win32 apps on Windows 11. ![open][open.svg]
 - [ModernFlyouts](https://modernflyouts-community.github.io/) - A modern Fluent Design replacement for the old Metro themed flyouts present in Windows. [![repo][repo.svg]](https://github.com/ModernFlyouts-Community/ModernFlyouts) [![store][store.svg]](https://apps.microsoft.com/store/detail/9MT60QV066RP) ![open][open.svg]
 - [Open-Shell-Menu](https://github.com/Open-Shell/Open-Shell-Menu) - Classic Shell Reborn. ![open][open.svg]
-- â¤ï¸ [Rainmeter](https://rainmeter.net/) - Desktop customization tool for Windows. [![repo][repo.svg]](https://github.com/rainmeter/rainmeter) ![open][open.svg]
+- ❤️ [Rainmeter](https://rainmeter.net/) - Desktop customization tool for Windows. [![repo][repo.svg]](https://github.com/rainmeter/rainmeter) ![open][open.svg]
 - [Seelen UI](https://github.com/eythaann/Seelen-UI) - The Fully Customizable Desktop Environment for Windows 10/11. [![store][store.svg]](https://apps.microsoft.com/detail/9p67c2d4t9fb) ![open][open.svg]
 - [Taskbar Groups](https://github.com/tjackenpacken/taskbar-groups) - Lightweight utility for organizing the taskbar through groups. ![open][open.svg]
 - [TileIconifier](https://github.com/Jonno12345/TileIconifier) - Creates tiles for most Windows 8.1 and 10 start menu icons. ![open][open.svg]
@@ -1454,8 +1454,8 @@
 
 ### Antivirus
 
-- â¤ï¸ [VirusTotal](https://www.virustotal.com/) - Free online malware detection service for analyzing suspicious files and URLs.
-- â¤ï¸ Windows Security - Windows 10 and 11 include Windows Security, which provides the latest antivirus protection.
+- ❤️ [VirusTotal](https://www.virustotal.com/) - Free online malware detection service for analyzing suspicious files and URLs.
+- ❤️ Windows Security - Windows 10 and 11 include Windows Security, which provides the latest antivirus protection.
 
 ### Decentralized Networks
 
@@ -1467,8 +1467,8 @@
 
 #### Disk Encryption Tools
 
-- â¤ï¸ Bitlocker - A Microsoft Windows security and encryption feature.
-- â¤ï¸ [VeraCrypt](https://www.veracrypt.fr/) - Disk encryption with strong security based on TrueCrypt. [![repo][repo.svg]](https://github.com/veracrypt/VeraCrypt) ![open][open.svg]
+- ❤️ Bitlocker - A Microsoft Windows security and encryption feature.
+- ❤️ [VeraCrypt](https://www.veracrypt.fr/) - Disk encryption with strong security based on TrueCrypt. [![repo][repo.svg]](https://github.com/veracrypt/VeraCrypt) ![open][open.svg]
 
 #### Steganography Tools
 
@@ -1477,12 +1477,12 @@
 
 #### Others
 
-- â¤ï¸[Age](https://age-encryption.org/) - A simple, modern and secure encryption tool. [![repo][repo.svg]](https://github.com/FiloSottile/age) ![open][open.svg]
+- ❤️[Age](https://age-encryption.org/) - A simple, modern and secure encryption tool. [![repo][repo.svg]](https://github.com/FiloSottile/age) ![open][open.svg]
 - [Rage](https://age-encryption.org/v1) - A simple, secure and modern file encryption tool (and Rust library) with small explicit keys, no config options, and UNIX-style composability. [![repo][repo.svg]](https://github.com/str4d/rage)
 - [winage](https://winage.spiegl.dev/) - Windows GUI version of the age file encryption tool (built on rage, the Rust implementation). [![repo][repo.svg]](https://github.com/spieglt/winage)
-- â¤ï¸ [cppcryptfs](https://github.com/bailey27/cppcryptfs) - An implementation of the gocryptfs encrypted overlay filesystem in C++ for Windows. ![open][open.svg]
-- â¤ï¸ [Cryptomator](https://cryptomator.org/) - Multi-platform transparent client-side encryption of your files in the cloud. [![repo][repo.svg]](https://github.com/cryptomator/cryptomator) ![open][open.svg]
-- â¤ï¸ [Gnupg](https://gnupg.org/) - A complete and free implementation of the OpenPGP standard as defined by PGP. ![open][open.svg]
+- ❤️ [cppcryptfs](https://github.com/bailey27/cppcryptfs) - An implementation of the gocryptfs encrypted overlay filesystem in C++ for Windows. ![open][open.svg]
+- ❤️ [Cryptomator](https://cryptomator.org/) - Multi-platform transparent client-side encryption of your files in the cloud. [![repo][repo.svg]](https://github.com/cryptomator/cryptomator) ![open][open.svg]
+- ❤️ [Gnupg](https://gnupg.org/) - A complete and free implementation of the OpenPGP standard as defined by PGP. ![open][open.svg]
 - [GpgFrontend](https://gpgfrontend.bktus.com/) - A modern, cross-platform OpenPGP tool with a unique dual-engine core: switch freely between the battle-tested GnuPG and a modern, memory-safe Rust rPGP backend. ![open][open.svg](https://github.com/saturneric/GpgFrontend)
 - [FileKey](https://filekey.app/) - FileKey is an offline web app that lets you quickly encrypt and share files using passkeys. [![repo][repo.svg]](https://github.com/RockwellShah/filekey) ![open][open.svg]
 - [Hat.sh](https://hat.sh/) - Encrypt and Decrypt files securely in your browser. [![repo][repo.svg]](https://github.com/sh-dv/hat.sh) ![open][open.svg]
@@ -1491,9 +1491,9 @@
 - [Horcrux](https://github.com/jesseduffield/horcrux) - Split your file into encrypted horcruxes so that you don't need to remember a passcode. ![open][open.svg]
 - [Kryptor](https://www.kryptor.co.uk/) - A simple, modern, and secure encryption and signing tool that aims to be a better version of age and Minisign. [![repo][repo.svg]](https://github.com/samuel-lucas6/Kryptor) ![open][open.svg]
 - [Minisign](https://jedisct1.github.io/minisign/) - A dead simple tool to sign files and verify digital signatures. [![repo][repo.svg]](https://github.com/jedisct1/minisign)
-- â¤ï¸ [Picocrypt](https://github.com/HACKERALERT/Picocrypt) - A very small, very simple, yet very secure encryption tool. ![open][open.svg]
+- ❤️ [Picocrypt](https://github.com/HACKERALERT/Picocrypt) - A very small, very simple, yet very secure encryption tool. ![open][open.svg]
 - [Picocrypt NG](https://github.com/Picocrypt-NG/Picocrypt-NG) - A very small, very simple, yet very secure encryption tool.
-- â¤ï¸ [SiriKali](https://mhogomchungu.github.io/sirikali/) - A Qt/C++ GUI front end to sshfs, ecryptfs-simple, cryfs, gocryptfs, securefs, fscrypt and encfs. [![repo][repo.svg]](https://github.com/mhogomchungu/sirikali) ![open][open.svg]
+- ❤️ [SiriKali](https://mhogomchungu.github.io/sirikali/) - A Qt/C++ GUI front end to sshfs, ecryptfs-simple, cryfs, gocryptfs, securefs, fscrypt and encfs. [![repo][repo.svg]](https://github.com/mhogomchungu/sirikali) ![open][open.svg]
 - [StatiCrypt](https://robinmoisson.github.io/staticrypt/) - Password protect a static HTML page, decrypted in-browser in JS with no dependency. [![repo][repo.svg]](https://github.com/robinmoisson/staticrypt)
 
 ### Firewalls
@@ -1501,26 +1501,26 @@
 - [Fort Firewall](https://github.com/tnodir/fort) - Fort Firewall for Windows. ![open][open.svg]
 - [Kestryl](https://github.com/HacanAle/Kestryl) - Kestryl makes that traffic visible. It shows every program that sends or receives data, how much it sends and where it goes, and it raises an alert when a program behaves like data theft, remote control or tampering. One click blocks it.
 - [Minimal Firewall](https://github.com/deminimis/minimalfirewall) - A lightweight frontend for Windows Firewall.
-- â¤ï¸ [Portmaster](https://safing.io/) - Monitor all network activity. [![repo][repo.svg]](https://github.com/safing/portmaster) ![open][open.svg]
-- â¤ï¸ [Simplewall](https://github.com/henrypp/simplewall) - Simple tool to configure Windows Filtering Platform (WFP) which can configure network activity on your computer. ![open][open.svg]
+- ❤️ [Portmaster](https://safing.io/) - Monitor all network activity. [![repo][repo.svg]](https://github.com/safing/portmaster) ![open][open.svg]
+- ❤️ [Simplewall](https://github.com/henrypp/simplewall) - Simple tool to configure Windows Filtering Platform (WFP) which can configure network activity on your computer. ![open][open.svg]
 - Windows Defender Firewall - A stateful host firewall.
 
 ### Password Managers
 
-- â¤ï¸ [Bitwarden](https://bitwarden.com/) - An open source password manager. [![repo][repo.svg]](https://github.com/bitwarden/desktop) [![store][store.svg]](https://apps.microsoft.com/store/detail/9PJSDV0VPK04) ![open][open.svg]
+- ❤️ [Bitwarden](https://bitwarden.com/) - An open source password manager. [![repo][repo.svg]](https://github.com/bitwarden/desktop) [![store][store.svg]](https://apps.microsoft.com/store/detail/9PJSDV0VPK04) ![open][open.svg]
 - [ChiPass](https://chipass.org/) - 
 A cross-platform password manager for people with extremely high demands on secure personal data management. [![repo][repo.svg]](https://codeberg.org/ChiPass/ChiPass)
-- â¤ï¸ [KeePassXC](https://keepassxc.org/) - A modern, secure, and open-source password manager that stores and manages your most sensitive information. [![repo][repo.svg]](https://github.com/keepassxreboot/keepassxc) [![store][store.svg]](https://apps.microsoft.com/store/detail/keepassxc/XP8K2L36VP0QMB) ![open][open.svg]
+- ❤️ [KeePassXC](https://keepassxc.org/) - A modern, secure, and open-source password manager that stores and manages your most sensitive information. [![repo][repo.svg]](https://github.com/keepassxreboot/keepassxc) [![store][store.svg]](https://apps.microsoft.com/store/detail/keepassxc/XP8K2L36VP0QMB) ![open][open.svg]
 - [KeeWeb](https://app.keeweb.info) - This webapp is a browser and desktop password manager compatible with KeePass databases. [![repo][repo.svg]](https://github.com/keeweb/keeweb) ![open][open.svg]
 - [Proton Pass](https://proton.me/pass) - Free password manager with identity protection. [![repo][repo.svg]](https://github.com/protonpass/) ![open][open.svg]
 - [Proton Authenticator](https://proton.me/authenticator) - 
-- â¤ï¸ [Ente Auth](https://auth.ente.io/) - An end-to-end encrypted, cross platform and free app for storing your 2FA codes with cloud backups. [![repo][repo.svg]](https://github.com/ente-io/ente) ![open][open.svg]
+- ❤️ [Ente Auth](https://auth.ente.io/) - An end-to-end encrypted, cross platform and free app for storing your 2FA codes with cloud backups. [![repo][repo.svg]](https://github.com/ente-io/ente) ![open][open.svg]
 - [Diceware Passphrase Generator](https://diceware.rempe.us/) - A tool for generating strong Diceware passwords, with entropy and crack time estimates. [![repo][repo.svg]](https://github.com/grempe/diceware) ![open][open.svg]
 - ~~[LessPass](https://www.lesspass.com/) - A stateless password manager.~~ [![repo][repo.svg]](https://github.com/lesspass/lesspass)
 
 ### EXIF Cleaning
 
-- â¤ï¸ [ExifCleaner](https://exifcleaner.com/) - Cross-platform desktop GUI app to clean image metadata. [![repo][repo.svg]](https://github.com/szTheory/exifcleaner) ![open][open.svg]
+- ❤️ [ExifCleaner](https://exifcleaner.com/) - Cross-platform desktop GUI app to clean image metadata. [![repo][repo.svg]](https://github.com/szTheory/exifcleaner) ![open][open.svg]
 - [ExifTool](https://exiftool.org/) - ExifTool is a platform-independent Perl library plus a command-line application for reading, writing and editing meta information in a wide variety of files.
 - [jExifToolGUI](https://hvdwolf.github.io/jExifToolGUI/) - Graphical frontend for the excellent command-line ExifTool by Phil Harvey. [![repo][repo.svg]](https://github.com/hvdwolf/jExifToolGUI) ![open][open.svg]
 - [PrivMeta](https://www.privmeta.com/) - A free, open-source metadata removal tool. [![repo][repo.svg]](https://github.com/tonixx/privmeta)
@@ -1554,9 +1554,9 @@ A cross-platform password manager for people with extremely high demands on secu
 - [Alpha Clicker](https://github.com/robiot/AlphaClicker) - Windows Autoclicker with a modern ui. ![open][open.svg]
 - [Auto Screen Capture](https://autoscreen.sourceforge.io/) - Automated screen capture utility. [![repo][repo.svg]](https://github.com/gavinkendall/autoscreen) ![open][open.svg]
 - [AutoActions](https://github.com/Codectory/AutoActions) - Application-based actions to change Windows settings (display, audio) or run any program or action. ![open][open.svg]
-- â¤ï¸ [AutoHotkey](https://autohotkey.com/) - A free, open source macro-creation and automation software utility that allows users to automate repetitive tasks. [![repo][repo.svg]](https://github.com/AutoHotkey/AutoHotkey) ![open][open.svg]
-- â¤ï¸ [Beeftext](https://beeftext.org/) - A text snippet tool for Windows. [![repo][repo.svg]](https://github.com/xmichelo/Beeftext) ![open][open.svg]
-- â¤ï¸ [espanso](https://espanso.org/) - A cross-platform Text Expander written in Rust. [![repo][repo.svg]](https://github.com/espanso/espanso) ![open][open.svg]
+- ❤️ [AutoHotkey](https://autohotkey.com/) - A free, open source macro-creation and automation software utility that allows users to automate repetitive tasks. [![repo][repo.svg]](https://github.com/AutoHotkey/AutoHotkey) ![open][open.svg]
+- ❤️ [Beeftext](https://beeftext.org/) - A text snippet tool for Windows. [![repo][repo.svg]](https://github.com/xmichelo/Beeftext) ![open][open.svg]
+- ❤️ [espanso](https://espanso.org/) - A cross-platform Text Expander written in Rust. [![repo][repo.svg]](https://github.com/espanso/espanso) ![open][open.svg]
 - [Macro Deck](https://macro-deck.app/) - A open source software to use your smartphone, tablet or almost any touch screen device with a internet browser as a simple macro pad or even as an powerful automation solution for streaming, gaming, content creation and more. [![repo][repo.svg]](https://github.com/Macro-Deck-org/Macro-Deck) ![open][open.svg]
 - [Mouse Jiggler](https://github.com/arkane-systems/mousejiggler) - A very simple piece of software whose sole function is to "fake" mouse input to Windows, and jiggle the mouse pointer back and forth. ![open][open.svg]
 - [Power Automate](https://apps.microsoft.com/store/detail/9NFTCH6J7FHV) - Power Automate allows you to automate web and desktop applications on your Windows desktop by mimicking the user interface actions like clicks, and keyboard input.
@@ -1572,20 +1572,20 @@ A cross-platform password manager for people with extremely high demands on secu
 
 - [Clipboard](https://getclipboard.app/) - A utility that lets you cut, copy, and paste text and files on any PC. [![repo][repo.svg]](https://github.com/Slackadays/Clipboard) ![open][open.svg]
 - [Clipboard Canvas](https://github.com/d2dyno1/ClipboardCanvas) - A tool that helps you be productive, preview multiple files on Infinite Canvas, save storage space with smart Reference Files, and work uninterruptibly with Autopaste. [![store][store.svg]](https://apps.microsoft.com/store/detail/9NN2NZG8RLTB) ![open][open.svg]
-- â¤ï¸ [CopyQ](https://hluk.github.io/CopyQ/) - An advanced clipboard manager with powerful editing and scripting features. [![repo][repo.svg]](https://github.com/hluk/CopyQ) ![open][open.svg]
-- â¤ï¸ [Ditto](https://ditto-cp.sourceforge.io/) - An extension to the standard windows clipboard. [![repo][repo.svg]](https://github.com/sabrogden/Ditto) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NBLGGH3ZBJQ)
+- ❤️ [CopyQ](https://hluk.github.io/CopyQ/) - An advanced clipboard manager with powerful editing and scripting features. [![repo][repo.svg]](https://github.com/hluk/CopyQ) ![open][open.svg]
+- ❤️ [Ditto](https://ditto-cp.sourceforge.io/) - An extension to the standard windows clipboard. [![repo][repo.svg]](https://github.com/sabrogden/Ditto) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NBLGGH3ZBJQ)
 - [PasteBar](https://www.pastebar.app/) - Limitless, Free Clipboard Manager for Mac and Windows. [![repo][repo.svg]](https://github.com/PasteBar/PasteBarApp)
 - [Rememory](https://github.com/hpavlo/Rememory) - A powerful clipboard manager that supercharges your productivity by saving everything you copy. ![open][open.svg]
 - [XClipper](https://kaustubhpatange.github.io/XClipper) - A clipboard manager for Windows & Android which helps to track clipboard activities and makes it easier to interact with them. [![repo][repo.svg]](https://github.com/KaustubhPatange/XClipper) ![open][open.svg]
 
 ### File Search
 
-- â¤ï¸ [Everything](https://www.voidtools.com/) - Locate files and folders by name instantly.
-- â¤ï¸ [EverythingToolbar](https://github.com/stnkl/EverythingToolbar) - Everything integration for the Windows taskbar.
+- ❤️ [Everything](https://www.voidtools.com/) - Locate files and folders by name instantly.
+- ❤️ [EverythingToolbar](https://github.com/stnkl/EverythingToolbar) - Everything integration for the Windows taskbar.
 - [OmniSearch](https://github.com/Eul45/omni-search) - Fast Windows desktop file search built with Tauri v2, Rust, and C++. [![store][store.svg]](https://apps.microsoft.com/detail/9NMZS1GMTCT2)
 - [Orange](https://0-range.github.io/) - A cross-platform desktop application for searching local files. [![repo][repo.svg]](https://github.com/naaive/orange) ![open][open.svg]
-- â¤ï¸ [dnGrep](https://dngrep.github.io/) - dnGrep allows you to search across files with easy-to-read results. [![repo][repo.svg]](https://github.com/dnGrep/dnGrep) ![open][open.svg]
-- â¤ï¸ [grepWin](https://tools.stefankueng.com/grepWin.html) - A powerful and fast search tool using regular expressions. [![repo][repo.svg]](https://github.com/stefankueng/grepWin) ![open][open.svg]
+- ❤️ [dnGrep](https://dngrep.github.io/) - dnGrep allows you to search across files with easy-to-read results. [![repo][repo.svg]](https://github.com/dnGrep/dnGrep) ![open][open.svg]
+- ❤️ [grepWin](https://tools.stefankueng.com/grepWin.html) - A powerful and fast search tool using regular expressions. [![repo][repo.svg]](https://github.com/stefankueng/grepWin) ![open][open.svg]
 
 ### Journaling
 
@@ -1596,17 +1596,17 @@ A cross-platform password manager for people with extremely high demands on secu
 ### Markdown Editors
 
 - [Dillinger](https://dillinger.io/) - A cloud-enabled, mobile-ready, offline-storage compatible. [![repo][repo.svg]](https://github.com/joemccann/dillinger) ![open][open.svg]
-- â¤ï¸ [MarkText](https://www.marktext.me/) - A simple and elegant markdown editor. [![repo][repo.svg]](https://github.com/marktext/marktext) ![open][open.svg]
+- ❤️ [MarkText](https://www.marktext.me/) - A simple and elegant markdown editor. [![repo][repo.svg]](https://github.com/marktext/marktext) ![open][open.svg]
 - [MindForger](https://www.mindforger.com/) - Thinking notebook and Markdown editor with LLM wingman. [![repo][repo.svg]](https://github.com/dvorka/mindforger) ![open][open.svg]
-- â¤ï¸ [PanWriter](https://panwriter.com/) - Markdown editor with pandoc integration and paginated preview. [![repo][repo.svg]](https://github.com/mb21/panwriter) ![open][open.svg]
+- ❤️ [PanWriter](https://panwriter.com/) - Markdown editor with pandoc integration and paginated preview. [![repo][repo.svg]](https://github.com/mb21/panwriter) ![open][open.svg]
 - [StackEdit](https://stackedit.io/) - In-browser Markdown editor. [![repo][repo.svg]](https://github.com/benweet/stackedit) ![open][open.svg]
 AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/joemccann/dillinger) ![open][open.svg]
 
 ### Mind Mapping
 
 - [ASCIIFlow](https://asciiflow.com/) - A client-side only web based application for drawing ASCII diagrams. [![repo][repo.svg]](https://github.com/lewish/asciiflow) ![open][open.svg]
-- â¤ï¸ [draw.io](https://app.diagrams.net/) - Free online diagram software.
-- â¤ï¸ [drawio-desktop](https://www.diagrams.net/) - An open source technology stack for building diagramming applications. [![repo][repo.svg]](https://github.com/jgraph/drawio-desktop) [![store][store.svg]](https://apps.microsoft.com/store/detail/drawio-diagrams/9MVVSZK43QQW)
+- ❤️ [draw.io](https://app.diagrams.net/) - Free online diagram software.
+- ❤️ [drawio-desktop](https://www.diagrams.net/) - An open source technology stack for building diagramming applications. [![repo][repo.svg]](https://github.com/jgraph/drawio-desktop) [![store][store.svg]](https://apps.microsoft.com/store/detail/drawio-diagrams/9MVVSZK43QQW)
 - [Gaphor](https://gaphor.org/) - A UML and SysML modeling application written in Python. [![repo][repo.svg]](https://github.com/gaphor/gaphor) ![open][open.svg]
 - [Heimer](https://github.com/juzzlin/Heimer) - A simple cross-platform mind map, diagram, and note-taking tool written in Qt. ![open][open.svg]
 - [mindmaps](https://www.mindmaps.app/) - An open source, offline capable, mind mapping application leveraging HTML5 technologies. [![repo][repo.svg]](https://github.com/drichard/mindmaps) ![open][open.svg]
@@ -1619,35 +1619,35 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 - [Anytype](https://anytype.io/) - With Anytype, you can build digital spaces around your interests. [![repo][repo.svg]](https://github.com/anyproto/anytype-ts) ![open][open.svg]
 - [Cryptee](https://crypt.ee/) - A privacy focused, encrypted and secure documents, notes, files and photos service. [![repo][repo.svg]](https://github.com/cryptee) ![open][open.svg]
 - [HelixNotes](https://helixnotes.com/) - A local markdown note-taking app built with Tauri, SvelteKit, and Rust. [![repo][repo.svg]](https://gitlab.com/ArkHost/HelixNotes)
-- â¤ï¸ [Joplin](https://joplinapp.org/) - A free, open source note taking and to-do application, which can handle a large number of notes organised into notebooks. [![repo][repo.svg]](https://github.com/laurent22/joplin) ![open][open.svg]
-- â¤ï¸ [Notesnook](https://notesnook.com/) - A fully end-to-end encrypted note taking alternative to Evernote. [![repo][repo.svg]](https://github.com/streetwriters/notesnook) ![open][open.svg]
+- ❤️ [Joplin](https://joplinapp.org/) - A free, open source note taking and to-do application, which can handle a large number of notes organised into notebooks. [![repo][repo.svg]](https://github.com/laurent22/joplin) ![open][open.svg]
+- ❤️ [Notesnook](https://notesnook.com/) - A fully end-to-end encrypted note taking alternative to Evernote. [![repo][repo.svg]](https://github.com/streetwriters/notesnook) ![open][open.svg]
 - [Opensideran](https://www.opensidian.org/) - A privacy-first, open-source, markdown PKM tool with graphs, canvas and community plugins. [![repo][repo.svg]](https://github.com/jpzk/opensidian)
 - [SilentNotes](https://www.martinstoeckli.ch/silentnotes) - A simple note taking app which respects your privacy. [![repo][repo.svg]](https://github.com/martinstoeckli/SilentNotes) [![store][store.svg]](https://apps.microsoft.com/store/detail/9P14JXNCRXSK) ![open][open.svg]
-- â¤ï¸ [Standard Notes](https://standardnotes.com/) - A free, open-source, and completely encrypted notes app. [![repo][repo.svg]](https://github.com/standardnotes/app)
+- ❤️ [Standard Notes](https://standardnotes.com/) - A free, open-source, and completely encrypted notes app. [![repo][repo.svg]](https://github.com/standardnotes/app)
 - [Simplenote](https://simplenote.com/) - The simplest way to keep notes. [![store][store.svg]](https://apps.microsoft.com/store/detail/9NXQQ40LDW3X)
 - [AppFlowy](https://www.appflowy.io/) - An open-source alternative to Notion. [![repo][repo.svg]](https://github.com/AppFlowy-IO/appflowy) ![open][open.svg]
 - [Beaver Notes](https://www.beavernotes.com/) - A privacy-focused note-taking application for macOS, Windows and GNU/Linux. [![repo][repo.svg]](https://github.com/Beaver-Notes/Beaver-Notes) ![open][open.svg]
 - [Foam](https://foambubble.github.io/) - A personal knowledge management and sharing system for VSCode. [![repo][repo.svg]](https://github.com/foambubble/foam) ![open][open.svg]
-- â¤ï¸ [Logseq](https://logseq.com/) - A privacy-first, open-source platform for knowledge management and collaboration. [![repo][repo.svg]](https://github.com/logseq/logseq) ![open][open.svg]
+- ❤️ [Logseq](https://logseq.com/) - A privacy-first, open-source platform for knowledge management and collaboration. [![repo][repo.svg]](https://github.com/logseq/logseq) ![open][open.svg]
 - [Notes](https://www.notes-foss.com/) - An open source and cross-platform note-taking app that is both beautiful and powerful. [![repo][repo.svg]](https://github.com/nuttyartist/notes) ![open][open.svg]
-- â¤ï¸ [Obsidian](https://obsidian.md/) - A powerful knowledge base on top of a local folder of plain text Markdown files.
-- â¤ï¸ [QOwnNotes](https://www.qownnotes.org/) - A plain-text file notepad and todo-list manager with markdown support and Nextcloud / ownCloud integration. [![repo][repo.svg]](https://github.com/pbek/QOwnNotes) ![open][open.svg]
+- ❤️ [Obsidian](https://obsidian.md/) - A powerful knowledge base on top of a local folder of plain text Markdown files.
+- ❤️ [QOwnNotes](https://www.qownnotes.org/) - A plain-text file notepad and todo-list manager with markdown support and Nextcloud / ownCloud integration. [![repo][repo.svg]](https://github.com/pbek/QOwnNotes) ![open][open.svg]
 - [Tolaria](https://tolaria.md/) - Desktop app to manage markdown knowledge bases. [![repo][repo.svg]](https://github.com/refactoringhq/tolaria)
-- â¤ï¸ [TriliumNext Notes](https://github.com/TriliumNext/Notes) - A hierarchical note taking application with focus on building large personal knowledge bases. ![open][open.svg]
+- ❤️ [TriliumNext Notes](https://github.com/TriliumNext/Notes) - A hierarchical note taking application with focus on building large personal knowledge bases. ![open][open.svg]
 - [VNote](https://docs.vnote.fun/) - A pleasant note-taking platform in native C++. [![repo][repo.svg]](https://github.com/vnotex/vnote) ![open][open.svg]
-- â¤ï¸ [Zettlr](https://www.zettlr.com/) - A Markdown Editor for the 21st century. [![repo][repo.svg]](https://github.com/Zettlr/Zettlr) ![open][open.svg]
+- ❤️ [Zettlr](https://www.zettlr.com/) - A Markdown Editor for the 21st century. [![repo][repo.svg]](https://github.com/Zettlr/Zettlr) ![open][open.svg]
 - [Butterfly](https://docs.butterfly.linwood.dev/) - Powerful, minimalistic, cross-platform, opensource note-taking app. [![repo][repo.svg]](https://github.com/LinwoodCloud/Butterfly) ![open][open.svg]
 - [Lorien](https://github.com/mbrlabs/Lorien) - An infinite canvas drawing/note-taking app that is focused on performance, small savefiles and simplicity. ![open][open.svg]
 - [Microsoft Journal](https://apps.microsoft.com/store/detail/9N318R854RHH) - A notetaking application that focuses on the inking experience.
 - [Rnote](https://rnote.flxzt.net/) - Sketch and take handwritten notes. [![repo][repo.svg]](https://github.com/flxzt/rnote) ![open][open.svg]
 - [Saber](https://saber.adil.hanney.org/) - The cross-platform open-source app built for handwriting. [![repo][repo.svg]](https://github.com/saber-notes/saber) ![open][open.svg]
-- â¤ï¸ [Xournal++](https://xournalpp.github.io/) - A handwriting notetaking software with PDF annotation support. [![repo][repo.svg]](https://github.com/xournalpp/xournalpp) ![open][open.svg]
+- ❤️ [Xournal++](https://xournalpp.github.io/) - A handwriting notetaking software with PDF annotation support. [![repo][repo.svg]](https://github.com/xournalpp/xournalpp) ![open][open.svg]
 
 ### Office
 
-- â¤ï¸ [CryptPad](https://cryptpad.fr/) - A collaboration suite that is end-to-end-encrypted and open-source. [![repo][repo.svg]](https://github.com/xwiki-labs/cryptpad) ![open][open.svg]
+- ❤️ [CryptPad](https://cryptpad.fr/) - A collaboration suite that is end-to-end-encrypted and open-source. [![repo][repo.svg]](https://github.com/xwiki-labs/cryptpad) ![open][open.svg]
 - [Grist](https://www.getgrist.com/) - A modern relational spreadsheet. [![repo][repo.svg]](https://github.com/gristlabs/grist-core/) ![open][open.svg]
-- â¤ï¸ [LibreOffice](https://www.libreoffice.org/) - A free and powerful office suite. [![repo][repo.svg]](https://git.libreoffice.org/core) ![open][open.svg]
+- ❤️ [LibreOffice](https://www.libreoffice.org/) - A free and powerful office suite. [![repo][repo.svg]](https://git.libreoffice.org/core) ![open][open.svg]
 - [ElixirOffice](https://github.com/leag1234/ElixirOffice) - An open source office suite for people used to Microsoft Office.
 - [Euro-Office](https://github.com/Euro-Office/DesktopEditors) - A free office suite that combines text, spreadsheet, presentation, and PDF editors & Diagram Viewer.
 - [Omnitext](https://hikashop-nicolas.github.io/omnitext/) - Browser / PWA / Android app to open any file, and edit documents and images. [![repo][repo.svg]](https://github.com/hikashop-nicolas/omnitext)
@@ -1709,7 +1709,7 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 ### Others
 
 - [ArtCraft](https://getartcraft.com/) - Open Source Tools and Models for Makers, Builders, and Creatives. [![repo][repo.svg]](https://github.com/storytold)
-- [Everything](https://puter.com/) - The Everything Project is an effort to rebuild and open-source the worldâ€™s software from scratch. [![repo][repo.svg]](https://github.com/HeyPuter/everything)
+- [Everything](https://puter.com/) - The Everything Project is an effort to rebuild and open-source the world’s software from scratch. [![repo][repo.svg]](https://github.com/HeyPuter/everything)
 - [LEKTRA](https://dheerajshenoy.github.io/lektra) - High-performance document and image viewer that prioritizes screen space and control. [![repo][repo.svg]](https://github.com/dheerajshenoy/lektra)
 - [Oryx](https://github.com/wmahfoudh/oryx) - Native code and text editor with the fastest Markdown renderer. [![store][store.svg]](https://apps.microsoft.com/detail/9NQGHNSJF3VB)
 - [Oleafly](https://oleafly.com/) - LaTeX, Typst, Quarto, Calpin and Markdown editor with live collaboration and AI agents. [![repo][repo.svg]](https://github.com/Oleafly/Oleafly)
@@ -1726,7 +1726,7 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 - [ntfy](https://ntfy.sh/) - A simple HTTP-based pub-sub notification service. [![repo][repo.svg]](https://github.com/binwiederhier/ntfy) ![open][open.svg]
 - [ClickPaste](https://github.com/Collective-Software/ClickPaste) - Windows 10 notification area app in C# that can paste clipboard contents as keystrokes to whatever location you click. ![open][open.svg]
 - [DropPoint](https://droppoint.netlify.app/) - Make drag-and-drop easier using DropPoint. [![repo][repo.svg]](https://github.com/GameGodS3/DropPoint) ![open][open.svg]
-- â¤ï¸ [QuickLook](https://pooi.moe/QuickLook/) - Bring macOS â€œQuick Lookâ€ feature to Windows. [![repo][repo.svg]](https://github.com/QL-Win/QuickLook) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NV4BS3L1H4S) ![open][open.svg]
+- ❤️ [QuickLook](https://pooi.moe/QuickLook/) - Bring macOS “Quick Look” feature to Windows. [![repo][repo.svg]](https://github.com/QL-Win/QuickLook) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NV4BS3L1H4S) ![open][open.svg]
 
 ## Travel and Location
 
@@ -1742,7 +1742,7 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 - [Kando](https://kando.menu/) - The Cross-Platform Pie Menu. [![repo][repo.svg]](https://github.com/kando-menu/kando) ![open][open.svg]
 - [LaunchyQt](https://github.com/samsonwang/LaunchyQt) - LaunchyQt is a fork of the keystroke launcher program Launchy but modernized. ![open][open.svg]
 - [Pinpoint](https://github.com/dkgv/pinpoint) - Keystroke launcher and productivity tool. ![open][open.svg]
-- â¤ï¸ [PowerToys](https://github.com/microsoft/PowerToys) - Windows system utilities to maximize productivity. [![store][store.svg]](https://apps.microsoft.com/store/detail/microsoft-powertoys/XP89DCGQ3K6VLD) ![open][open.svg]
+- ❤️ [PowerToys](https://github.com/microsoft/PowerToys) - Windows system utilities to maximize productivity. [![store][store.svg]](https://apps.microsoft.com/store/detail/microsoft-powertoys/XP89DCGQ3K6VLD) ![open][open.svg]
 - [SystemTrayMenu](https://github.com/Hofknecht/SystemTrayMenu) - Browse and open your files easily. [![store][store.svg]](https://apps.microsoft.com/store/detail/9N24F8ZBJMT1) ![open][open.svg]
 - [ueli](https://ueli.app/) - A keystroke launcher for Windows and macOS. [![repo][repo.svg]](https://github.com/oliverschwendener/ueli) ![open][open.svg]
 - [Vicinae](https://vicinae.com/) - A focused launcher for your desktop - native, fast, extensible. [![repo][repo.svg]](https://github.com/vicinaehq/vicinae)
@@ -1757,9 +1757,9 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 - [DISMTools](https://github.com/CodingWonders/DISMTools) - A front-end for DISM that lets you manage your Windows Imaging (WIM) files and a whole lot more. ![open][open.svg]
 - [Macrium Reflect Free](https://www.macrium.com/) - The complete backup solution for personal use.
 - [UrBackup](http://www.urbackup.org/) - An easy to setup Open Source client/server backup system. [![repo][repo.svg]](https://github.com/uroni) ![open][open.svg]
-- â¤ï¸ [Veeam Agent for Microsoft Windows Free](https://www.veeam.com/agent-for-windows-community-edition.html) & [Veeam Backup & Replication Community Edition](https://www.veeam.com/virtual-machine-backup-solution-free.html) - The free backup software to protect virtual, physical and cloud workloads.
-- â¤ï¸ [Etcher](https://etcher.io/) - A powerful OS image flasher. [![repo][repo.svg]](https://github.com/balena-io/etcher) ![open][open.svg]
-- â¤ï¸ [Rufus](https://rufus.ie/) - A utility that helps format and create bootable USB flash drives. [![repo][repo.svg]](https://github.com/pbatard/rufus) [![store][store.svg]](https://apps.microsoft.com/store/detail/9PC3H3V7Q9CH) ![open][open.svg]
+- ❤️ [Veeam Agent for Microsoft Windows Free](https://www.veeam.com/agent-for-windows-community-edition.html) & [Veeam Backup & Replication Community Edition](https://www.veeam.com/virtual-machine-backup-solution-free.html) - The free backup software to protect virtual, physical and cloud workloads.
+- ❤️ [Etcher](https://etcher.io/) - A powerful OS image flasher. [![repo][repo.svg]](https://github.com/balena-io/etcher) ![open][open.svg]
+- ❤️ [Rufus](https://rufus.ie/) - A utility that helps format and create bootable USB flash drives. [![repo][repo.svg]](https://github.com/pbatard/rufus) [![store][store.svg]](https://apps.microsoft.com/store/detail/9PC3H3V7Q9CH) ![open][open.svg]
 - [UNetbootin](http://unetbootin.github.io/) - UNetbootin allows you to create bootable Live USB drives for Ubuntu and other Linux distributions without burning a CD. [![repo][repo.svg]](https://github.com/unetbootin/unetbootin)
 - [USBImager](https://gitlab.com/bztsrc/usbimager) - A very minimal GUI app that can write compressed disk images to USB drives.
 - [MultiOS-USB](https://github.com/Mexit/MultiOS-USB) - Boot operating systems directly from ISO/WIM images. ![open][open.svg]
@@ -1782,7 +1782,7 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 
 ### File Shredders
 
-- â¤ï¸ [Eraser](https://eraser.heidi.ie/) - A secure data removal tool for Windows.
+- ❤️ [Eraser](https://eraser.heidi.ie/) - A secure data removal tool for Windows.
 - [Permadelete](https://github.com/devs-krd/permadelete) - An easy to use and beautiful app for shredding files and folders permanently. [![store][store.svg]](https://apps.microsoft.com/store/detail/9MVHV99VWL64) ![open][open.svg]
 - [Turbo Delete](https://github.com/XtremeDevX/turbo-delete) - A blazing fast alternative to the default Windows delete. ![open][open.svg]
 
@@ -1801,13 +1801,13 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 
 #### Others
 
-- â¤ï¸ [CrystalDiskInfo](https://crystalmark.info/) - A HDD/SSD utility software which supports a part of USB, Intel RAID and NVMe. [![store][store.svg]](https://apps.microsoft.com/store/detail/crystaldiskinfo/XP8K4RGX25G3GM)
-- â¤ï¸ [CrystalDiskMark](https://crystalmark.info/) - A simple storage benchmark.
+- ❤️ [CrystalDiskInfo](https://crystalmark.info/) - A HDD/SSD utility software which supports a part of USB, Intel RAID and NVMe. [![store][store.svg]](https://apps.microsoft.com/store/detail/crystaldiskinfo/XP8K4RGX25G3GM)
+- ❤️ [CrystalDiskMark](https://crystalmark.info/) - A simple storage benchmark.
 - [Glow](https://turkaysoft.com/) - Advanced System Analysis Software. [![repo][repo.svg]](https://github.com/turkaysoft/glow)
 - [GSmartControl](https://gsmartcontrol.shaduri.dev/) - Hard disk drive and SSD health inspection tool. [![repo][repo.svg]](https://github.com/ashaduri/gsmartcontrol) ![open][open.svg]
 - [NeoHtop](https://abdenasser.github.io/neohtop/) - A modern, open-source system monitor for macOS, Linux and Windows. [![repo][repo.svg]](https://github.com/Abdenasser/neohtop)
-- â¤ï¸ [HWiNFO](https://www.hwinfo.com/) - Comprehensive Hardware Analysis, Monitoring and Reporting for Windows and DOS.
-- â¤ï¸ [Libre Hardware Monitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) - A fork of Open Hardware Monitor. ![open][open.svg]
+- ❤️ [HWiNFO](https://www.hwinfo.com/) - Comprehensive Hardware Analysis, Monitoring and Reporting for Windows and DOS.
+- ❤️ [Libre Hardware Monitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) - A fork of Open Hardware Monitor. ![open][open.svg]
 - [Sidebar Diagnostics](https://github.com/ArcadeRenegade/SidebarDiagnostics) - A simple sidebar for Windows desktop that displays hardware diagnostic information. ![open][open.svg]
 - [Fastfetch](https://github.com/fastfetch-cli/fastfetch) - A maintained, feature-rich and performance oriented, neofetch like system information tool. ![open][open.svg]
 - [Winfetch](https://github.com/kiedtl/winfetch) - A command-line system information utility written in PowerShell. ![open][open.svg]
@@ -1823,20 +1823,20 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 ### Package Managers
 
 - [Chocolatey GUI](https://github.com/chocolatey/ChocolateyGUI) - A delicious GUI for Chocolatey. ![open][open.svg]
-- â¤ï¸ [Chocolatey](https://chocolatey.org/) - The package manager for Windows. [![repo][repo.svg]](https://github.com/chocolatey/choco) ![open][open.svg]
-- â¤ï¸ [Scoop](https://scoop.sh/) - A command-line installer for Windows. [![repo][repo.svg]](https://github.com/lukesampson/scoop)
+- ❤️ [Chocolatey](https://chocolatey.org/) - The package manager for Windows. [![repo][repo.svg]](https://github.com/chocolatey/choco) ![open][open.svg]
+- ❤️ [Scoop](https://scoop.sh/) - A command-line installer for Windows. [![repo][repo.svg]](https://github.com/lukesampson/scoop)
 - [Fluent Store](https://github.com/yoshiask/FluentStore) - A unifying frontend for Windows app stores and package managers. ![open][open.svg]
-- â¤ï¸ [UniGetUI](https://www.marticliment.com/unigetui/) - The Graphical Interface for your package managers. [![repo][repo.svg]](https://github.com/marticliment/UniGetUI) [![store][store.svg]](https://apps.microsoft.com/detail/xpfftq032ptphf) ![open][open.svg]
-- â¤ï¸ [winget](https://github.com/microsoft/winget-cli) - Microsoft's open-source CLI packager manager for Windows. [![store][store.svg]](https://apps.microsoft.com/store/detail/9NBLGGH4NNS1) ![open][open.svg]
+- ❤️ [UniGetUI](https://www.marticliment.com/unigetui/) - The Graphical Interface for your package managers. [![repo][repo.svg]](https://github.com/marticliment/UniGetUI) [![store][store.svg]](https://apps.microsoft.com/detail/xpfftq032ptphf) ![open][open.svg]
+- ❤️ [winget](https://github.com/microsoft/winget-cli) - Microsoft's open-source CLI packager manager for Windows. [![store][store.svg]](https://apps.microsoft.com/store/detail/9NBLGGH4NNS1) ![open][open.svg]
 - [winstall](https://winstall.app/) - A web app for browsing and installing Windows Package Manager apps. [![repo][repo.svg]](https://github.com/MehediH/winstall) ![open][open.svg]
 - [Topgrade](https://github.com/topgrade-rs/topgrade) - Keeping your system up to date usually involves invoking multiple package managers. ![open][open.svg]
 - [PortableApps.com](https://portableapps.com/) - A website offering many free, commonly used Windows applications that have been specially packaged for portability.
-- â¤ï¸ [BCUninstaller](https://www.bcuninstaller.com/) - A free program uninstaller. [![repo][repo.svg]](https://github.com/Klocman/Bulk-Crap-Uninstaller) ![open][open.svg]
-- â¤ï¸ [GeekUninstaller](https://geekuninstaller.com/) - A portable software uninstaller.
+- ❤️ [BCUninstaller](https://www.bcuninstaller.com/) - A free program uninstaller. [![repo][repo.svg]](https://github.com/Klocman/Bulk-Crap-Uninstaller) ![open][open.svg]
+- ❤️ [GeekUninstaller](https://geekuninstaller.com/) - A portable software uninstaller.
 
 ### Phone Companion
 
-- â¤ï¸ [KDE Connect](https://kdeconnect.kde.org/) - Enabling communication between all your devices. [![repo][repo.svg]](https://invent.kde.org/network/kdeconnect-kde) [![store][store.svg]](https://apps.microsoft.com/store/detail/9N93MRMSXBF0) ![open][open.svg]
+- ❤️ [KDE Connect](https://kdeconnect.kde.org/) - Enabling communication between all your devices. [![repo][repo.svg]](https://invent.kde.org/network/kdeconnect-kde) [![store][store.svg]](https://apps.microsoft.com/store/detail/9N93MRMSXBF0) ![open][open.svg]
 - [NectarLink](https://nectarlink.org/) - Your Android phone and your PC, working as one. [![repo][repo.svg]](https://github.com/thtbee/nectarlink)
 - Phone Link - Link your Android phone and PC to view and reply to text messages, make and receive calls, view your notifications, and more.
 - [Sefirah](https://github.com/shrimqy/Sefirah) - Phone Link / KDE Connect alternative with Notification Mirroring, Screen Mirroring, Clipboard Sync, File Transfer, Media Control. [![store][store.svg]](https://apps.microsoft.com/detail/9pjv6d1jpg0h) ![open][open.svg]
@@ -1882,7 +1882,7 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 - [AltStore](https://altstore.io/) - An alternative app store for non-jailbroken iOS devices. [![repo][repo.svg]](https://github.com/rileytestut/AltStore) ![open][open.svg]
 - [iDescriptor](https://idescriptor.github.io/) - Privacy-first, open-source and free idevice management tool written in Rust and Qt. [![repo][repo.svg]](https://github.com/iDescriptor/iDescriptor)
 - [CompactGUI](https://github.com/ImminentFate/CompactGUI) - Visual Interface for the Windows 10 Compact Function.
-- â¤ï¸ [Driver Store Explorer](https://github.com/lostindark/DriverStoreExplorer) - Driver Store Explorer [RAPR] makes it easier to deal with Windows driver store. ![open][open.svg]
+- ❤️ [Driver Store Explorer](https://github.com/lostindark/DriverStoreExplorer) - Driver Store Explorer [RAPR] makes it easier to deal with Windows driver store. ![open][open.svg]
 - [FontForge](http://fontforge.org/) - Free (libre) font editor for Windows, Mac OS X and GNU+Linux. [![repo][repo.svg]](https://github.com/fontforge/fontforge) ![open][open.svg]
 - [GestureSign](https://github.com/TransposonY/GestureSign) - A gesture recognition software for Windows tablet. ![open][open.svg]
 - [Key'n'Stroke](https://github.com/Phaiax/Key-n-Stroke) - Displays Keystrokes in an overlay window and visualize mouse clicks. ![open][open.svg]
@@ -1907,8 +1907,8 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 
 - [FCast](https://gitlab.futo.org/videostreaming/fcast) - Open source protocol for audio and video content streaming. ![open][open.svg]
 - [Go2TV](https://github.com/alexballas/go2tv) - Cast media files to UPnP/DLNA Media Renderers and Smart TVs. ![open][open.svg]
-- â¤ï¸ [Jellyfin](https://jellyfin.org/) - A personal media server and client. [![repo][repo.svg]](https://github.com/jellyfin) ![open][open.svg]
-- â¤ï¸ [Kodi](https://kodi.tv/) - An award-winning free and open source software media player and entertainment hub for digital media for HTPCs (Home theater PCs). [![repo][repo.svg]](https://github.com/xbmc/xbmc) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NBLGGH4T892)
+- ❤️ [Jellyfin](https://jellyfin.org/) - A personal media server and client. [![repo][repo.svg]](https://github.com/jellyfin) ![open][open.svg]
+- ❤️ [Kodi](https://kodi.tv/) - An award-winning free and open source software media player and entertainment hub for digital media for HTPCs (Home theater PCs). [![repo][repo.svg]](https://github.com/xbmc/xbmc) [![store][store.svg]](https://apps.microsoft.com/store/detail/9NBLGGH4T892)
 - [Macast](https://xfangfang.github.io/Macast/) - A menu bar application using mpv as DLNA Media Renderer. [![repo][repo.svg]](https://github.com/xfangfang/Macast) ![open][open.svg]
 - [Seanime](https://seanime.app/) - Open-source media server with a web interface and desktop app for anime and manga. [![repo][repo.svg]](https://github.com/5rahim/seanime)
 - [Universal Media Server](https://www.universalmediaserver.com/) - A DLNA, UPnP and HTTP(S) Media Server. [![repo][repo.svg]](https://github.com/UniversalMediaServer/UniversalMediaServer) ![open][open.svg]
@@ -1923,41 +1923,41 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 ### Video Converters
 
 - [Edconv](https://github.com/edneyosf/Edconv) - A user-friendly FFmpeg GUI.
-- â¤ï¸ [FFmpeg](https://ffmpeg.org/) - A collection of libraries and tools to process multimedia content such as audio, video, subtitles and related metadata. [![repo][repo.svg]](https://git.ffmpeg.org/gitweb/ffmpeg.git) ![open][open.svg]
+- ❤️ [FFmpeg](https://ffmpeg.org/) - A collection of libraries and tools to process multimedia content such as audio, video, subtitles and related metadata. [![repo][repo.svg]](https://git.ffmpeg.org/gitweb/ffmpeg.git) ![open][open.svg]
 - [Frame](https://www.framegui.app/) - A native media conversion utility built in Rust. [![repo][repo.svg]](https://github.com/66HEX/frame)
-- â¤ï¸ [HandBrake](https://handbrake.fr/) - An open-source video transcoder. [![repo][repo.svg]](https://github.com/HandBrake/HandBrake)
-- â¤ï¸ [LosslessCut](https://mifi.no/losslesscut/) - The swiss army knife of lossless video/audio editing. [![repo][repo.svg]](https://github.com/mifi/lossless-cut) [![store][store.svg]](https://apps.microsoft.com/store/detail/losslesscut/9P30LSR4705L) ![open][open.svg]
+- ❤️ [HandBrake](https://handbrake.fr/) - An open-source video transcoder. [![repo][repo.svg]](https://github.com/HandBrake/HandBrake)
+- ❤️ [LosslessCut](https://mifi.no/losslesscut/) - The swiss army knife of lossless video/audio editing. [![repo][repo.svg]](https://github.com/mifi/lossless-cut) [![store][store.svg]](https://apps.microsoft.com/store/detail/losslesscut/9P30LSR4705L) ![open][open.svg]
 - [VidCoder](https://vidcoder.net/) - An open-source DVD/Blu-ray ripping and video transcoding application. [![repo][repo.svg]](https://github.com/RandomEngy/VidCoder) [![store][store.svg]](https://apps.microsoft.com/store/detail/9N78DHWZ3DJX) ![open][open.svg]
 
 ### Video Editors
 
 - [Auto-Editor](https://auto-editor.com/) - Auto-Editor is a command line application for automatically editing video and audio by analyzing a variety of methods, most notably audio loudness. [![repo][repo.svg]](https://github.com/WyattBlue/auto-editor) ![open][open.svg]
 - [Concat](https://concatapp.com/) - The open-source CapCut alternative (with MCP). [![repo][repo.svg]](https://github.com/jub0t/Concat)
-- â¤ï¸ [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - A color grading and non-linear video editing application.
+- ❤️ [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - A color grading and non-linear video editing application.
 - [Drift](https://cutwire.org/drift) - A free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg. [![repo][repo.svg]](https://github.com/CutWire-Studios/Drift) [![store][store.svg]](https://apps.microsoft.com/detail/9PHHBZ07FRSZ)
 - [Kdenlive](https://kdenlive.org/) - Free and open source video editor. [![repo][repo.svg]](https://github.com/KDE/kdenlive) ![open][open.svg]
 - [Olive](https://olivevideoeditor.org/) - Free open-source non-linear video editor. [![repo][repo.svg]](https://github.com/olive-editor/olive) ![open][open.svg]
 - [OpenCut](https://opencut.app/) - The open-source CapCut alternative. [![repo][repo.svg]](https://github.com/OpenCut-app/OpenCut)
 - [OpenShot](http://www.openshot.org/) - An award-winning free and open-source video editor. [![repo][repo.svg]](https://github.com/OpenShot/openshot-qt) ![open][open.svg]
-- â¤ï¸ [Shotcut](https://www.shotcut.org/) - A free, open source, cross-platform video editor. [![repo][repo.svg]](https://github.com/mltframework/shotcut) ![open][open.svg]
+- ❤️ [Shotcut](https://www.shotcut.org/) - A free, open source, cross-platform video editor. [![repo][repo.svg]](https://github.com/mltframework/shotcut) ![open][open.svg]
 - [StaxRip](https://github.com/staxrip/staxrip) - Video encoding GUI for Windows. ![open][open.svg]
 - [Kinovea](https://www.kinovea.org/) - A video annotation tool designed for motion analysis. [![repo][repo.svg]](https://github.com/Kinovea/Kinovea) ![open][open.svg]
 - [MKVToolNix](https://mkvtoolnix.download/) - A set of tools to create, alter and inspect Matroska files under Linux, other Unices and Windows. [![repo][repo.svg]](https://codeberg.org/mbunkus/mkvtoolnix)
 - [Natron](http://natrongithub.github.io/) - Open-source video compositing software. [![repo][repo.svg]](https://github.com/NatronGitHub/Natron) ![open][open.svg]
-- â¤ï¸ [Astrofox](https://astrofox.io/) - A motion graphics program that lets turn audio into amazing videos. [![repo][repo.svg]](https://github.com/astrofox-io/astrofox) ![open][open.svg]
+- ❤️ [Astrofox](https://astrofox.io/) - A motion graphics program that lets turn audio into amazing videos. [![repo][repo.svg]](https://github.com/astrofox-io/astrofox) ![open][open.svg]
 - [Mediabits.io](https://app.mediabits.io/) - Mediabits.io lets anyone create engaging videos for their audio, perfect for sharing on social media. [![repo][repo.svg]](https://github.com/MediaBits-io/editor) ![open][open.svg]
 - ~~[Clipchamp](https://clipchamp.com/) - Free online video editor.~~
 
 ### Video Players
 
 - [Flick](https://flick.mohtasham.dev/) - A Rust video player with a monochrome GPUI interface and libmpv playback. [![repo][repo.svg]](https://github.com/MohtashamMurshid/flick)
-- â¤ï¸ Media Player - Media Player is designed to make listening to and watching your multimedia content more enjoyable.
+- ❤️ Media Player - Media Player is designed to make listening to and watching your multimedia content more enjoyable.
 - [Nuvio Media](https://nuvio.tv/) - A free, open-source media player for your phone, your desktop, and the TV you already own. [![repo][repo.svg]](https://github.com/NuvioMedia)
 - [Rise Media Player](https://github.com/Rise-Software/Rise-Media-Player) - One media player for everything you own or stream. ![open][open.svg]
 - [MPC-BE](https://github.com/Aleksoid1978/MPC-BE) - A free and open source audio and video player. ![open][open.svg]
-- â¤ï¸ [MPC-HC](https://github.com/clsid2/mpc-hc) - A free and open-source video and audio player. ![open][open.svg]
+- ❤️ [MPC-HC](https://github.com/clsid2/mpc-hc) - A free and open-source video and audio player. ![open][open.svg]
 - [MPC-QT](https://mpc-qt.github.io/) - Media Player Classic reimplemented with Qt and libmpv. [![repo][repo.svg]](https://github.com/mpc-qt/mpc-qt)
-- â¤ï¸ [mpv.net](https://github.com/stax76/mpv.net) - A modern media player for Windows based on the popular mpv player. [![store][store.svg]](https://apps.microsoft.com/store/detail/9N64SQZTB3LM) ![open][open.svg]
+- ❤️ [mpv.net](https://github.com/stax76/mpv.net) - A modern media player for Windows based on the popular mpv player. [![store][store.svg]](https://apps.microsoft.com/store/detail/9N64SQZTB3LM) ![open][open.svg]
 - [mpv](https://mpv.io/) - A free, open source, and cross-platform media player. [![repo][repo.svg]](https://github.com/mpv-player/mpv) ![open][open.svg]
 - [Namida](https://github.com/namidaco/namida) - A Beautiful and Feature-rich Music & Video Player with Youtube Support, Built in Flutter.
 - [SMPlayer](https://www.smplayer.info/) - Free Media Player with built-in codecs. [![repo][repo.svg]](https://github.com/smplayer-dev/smplayer) [![store][store.svg]](https://apps.microsoft.com/store/detail/9N80Q5M0QXW6) ![open][open.svg]
@@ -1975,22 +1975,22 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 
 ### Video Streaming
 
-- â¤ï¸ [FreeTube](https://freetubeapp.io/) - An Open Source YouTube app for privacy. [![repo][repo.svg]](https://github.com/FreeTubeApp/FreeTube) ![open][open.svg]
+- ❤️ [FreeTube](https://freetubeapp.io/) - An Open Source YouTube app for privacy. [![repo][repo.svg]](https://github.com/FreeTubeApp/FreeTube) ![open][open.svg]
 - [OpenTubeX](https://opentubex.org/) - An open-source, highly customizable, privacy-focused YouTube client. [![repo][repo.svg]](https://github.com/OpenTubeX/OpenTubeX)
 - [Grayjay](https://grayjay.app/desktop/) - Grayjay combines video content from multiple platforms, such as YouTube, PeerTube, Twitch, and others, into one app, removing the need to switch between different platforms.
 - [Materialious](https://materialio.us/) - Materialious is a privacy respecting frontend for YouTube built ontop of Invidious. [![repo][repo.svg]](https://github.com/Materialious/Materialious) ![open][open.svg]
 - [NouTube](https://oss.nonbili.jp/noutube) - Android, iOS, and Desktop app for YouTube and YouTube Music. [![repo][repo.svg]](https://github.com/nonbili/NouTube)
 - [Invidious](https://invidious.io/) - An alternative front-end to YouTube. [![repo][repo.svg]](https://github.com/iv-org/invidious) ![open][open.svg]
-- â¤ï¸ [Piped](https://piped.video/) - An alternative privacy-friendly YouTube frontend which is efficient by design. [![repo][repo.svg]](https://github.com/TeamPiped/Piped) ![open][open.svg]
+- ❤️ [Piped](https://piped.video/) - An alternative privacy-friendly YouTube frontend which is efficient by design. [![repo][repo.svg]](https://github.com/TeamPiped/Piped) ![open][open.svg]
 - [Streamlink Twitch GUI](https://streamlink.github.io/streamlink-twitch-gui/) - A multi platform Twitch.tv browser for Streamlink. ![open][open.svg]
 - [MotionMonkey](https://omega.gg/MotionMonkey) - A semantic video player designed to stream Internet videos from a single query. [![store][store.svg]](https://apps.microsoft.com/store/detail/9N7BZ2P6ZCZT)
 - [Popcorn Time](https://github.com/popcorn-official/popcorn-desktop) - A free BitTorrent client that includes an integrated media player.
 
 ### Group Viewing
 
-- â¤ï¸ [Metastream](https://getmetastream.com/) - Watch streaming media with friends. [![repo][repo.svg]](https://github.com/samuelmaddock/metastream)
+- ❤️ [Metastream](https://getmetastream.com/) - Watch streaming media with friends. [![repo][repo.svg]](https://github.com/samuelmaddock/metastream)
 - [OpenTogetherTube](https://opentogethertube.com/) - The easy way to watch videos with your friends. [![repo][repo.svg]](https://github.com/dyc3/opentogethertube) ![open][open.svg]
-- â¤ï¸ [Syncplay](https://syncplay.pl/) - Syncplay synchronises the position and play state of multiple media players so that the viewers can watch the same thing at the same time. [![repo][repo.svg]](https://github.com/Syncplay/syncplay) ![open][open.svg]
+- ❤️ [Syncplay](https://syncplay.pl/) - Syncplay synchronises the position and play state of multiple media players so that the viewers can watch the same thing at the same time. [![repo][repo.svg]](https://github.com/Syncplay/syncplay) ![open][open.svg]
 - [WatchParty](https://www.watchparty.me/) - A website for watching videos together. [![repo][repo.svg]](https://github.com/howardchung/watchparty) ![open][open.svg]
 
 ### Others
@@ -2013,7 +2013,7 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 
 ## References & Acknowledgements
 
-***â¬†ï¸[back to top](#contents)â¬†ï¸***
+***⬆️[back to top](#contents)⬆️***
 
 - [GitHub](https://github.com/)
 - [AlternativeTo](https://alternativeto.net/)
