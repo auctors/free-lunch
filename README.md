@@ -990,7 +990,7 @@
 - [Blaze](https://blaze.vercel.app/) - A P2P file sharing web app. [![repo][repo.svg]](https://github.com/blenderskool/blaze) ![open][open.svg]
 - [FilePizza](https://file.pizza/) - Peer-to-peer file transfers in your browser. [![repo][repo.svg]](https://github.com/kern/filepizza)
 - [PairDrop](https://pairdrop.net/) - Local file sharing in your web browser. [![repo][repo.svg]](https://github.com/schlagmichdoch/PairDrop) ![open][open.svg]
-- [libcimbar](https://cimbar.org/) - Optimized implementation for color-icon-matrix barcodes. [![repo][repo.svg]](https://github.com/sz3/libcimbar) ![open][open.svg]
+- [libcimbar](https://cimbar.org/) - Optimized implementation for color-icon-matrix barcodes. [![repo][repo.svg]](https://github.com/sz3/libcimbar) ![open][open.svg]- [AirPane](https://panetool.com/airpane) - Zero-install browser-to-browser WebRTC P2P file and clipboard transfer between phone and computer, no app install, original quality. [![repo][repo.svg]](https://github.com/jyjyxt/pane-tool) ![open][open.svg]
 
 ### LAN File Sharing
 
