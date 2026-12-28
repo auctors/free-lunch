@@ -1257,6 +1257,7 @@
 - [Pomatez](https://zidoro.github.io/pomatez/) - An open-source Pomodoro timer application aimed for simplicity and productivity. [![repo][repo.svg]](https://github.com/zidoro/pomatez/) ![open][open.svg]
 - [Pomotroid](https://splode.github.io/pomotroid/) - Simple and visually-pleasing Pomodoro timer. [![repo][repo.svg]](https://github.com/Splode/pomotroid) ![open][open.svg]
 - [Quitter](https://brandonp2412.github.io/Quitter/) - Private, offline addiction-recovery and sobriety tracker with milestones, journaling, notifications, and custom quit journeys. [![repo][repo.svg]](https://github.com/brandonp2412/Quitter) [![store][store.svg]](https://apps.microsoft.com/detail/9PKVZWDG3FGC)
+- [Health Vietnam](https://healthvietnam.com/) - Free, browser-private clinical calculators, health quizzes, medical directory, and read-only remote MCP endpoint. [![repo][repo.svg]](https://github.com/healthvietnam/healthvietnam.com)
 - [Stretchly](https://hovancik.net/stretchly) - The break time reminder app. [![repo][repo.svg]](https://github.com/hovancik/stretchly) ![open][open.svg]
 - [Workrave](https://workrave.org/) - A free program that assists in the recovery and prevention of Repetitive Strain Injury (RSI). [![repo][repo.svg]](https://github.com/rcaelers/workrave) ![open][open.svg]
 
