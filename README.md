@@ -1551,6 +1551,7 @@ A cross-platform password manager for people with extremely high demands on secu
 ### Automation
 
 - [Alpha Clicker](https://github.com/robiot/AlphaClicker) - Windows Autoclicker with a modern ui. ![open][open.svg]
+- [AstraDesk](https://github.com/Moresyl/AstraDesk) - Let an AI assistant test Windows apps on a separate desktop while you keep using your mouse and keyboard. ![open][open.svg]
 - [Auto Screen Capture](https://autoscreen.sourceforge.io/) - Automated screen capture utility. [![repo][repo.svg]](https://github.com/gavinkendall/autoscreen) ![open][open.svg]
 - [AutoActions](https://github.com/Codectory/AutoActions) - Application-based actions to change Windows settings (display, audio) or run any program or action. ![open][open.svg]
 - ❤️ [AutoHotkey](https://autohotkey.com/) - A free, open source macro-creation and automation software utility that allows users to automate repetitive tasks. [![repo][repo.svg]](https://github.com/AutoHotkey/AutoHotkey) ![open][open.svg]
