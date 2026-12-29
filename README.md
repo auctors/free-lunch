@@ -521,6 +521,7 @@
 - [Spotube](https://spotube.org/) - A lightweight free Spotify crossplatform-client which handles playback manually, streams music using Youtube & no Spotify premium account is needed. [![repo][repo.svg]](https://github.com/team-spotube/spotube)
 - [YouTube Music Desktop](https://ytmdesktop.app/) - A Desktop App for YouTube Music.
 - [Pear Desktop](https://github.com/pear-devs/pear-desktop) - YouTube Music Desktop App bundled with custom plugins (and built-in ad blocker / downloader). ![open][open.svg]
+- [Zenith Player](https://zenithplayer.me/) - A YouTube Music player with synced lyrics, karaoke, an equalizer and local files. Works without an account. [![repo][repo.svg]](https://github.com/tonieninja/zenith-player) ![open][open.svg]
 
 ### Music Tag Editors
 
