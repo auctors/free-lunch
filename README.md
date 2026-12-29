@@ -581,6 +581,7 @@
 - [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) - GUI for a Vocal Remover that uses Deep Neural Networks.
 - [AndroidMic](https://github.com/teamclouday/AndroidMic) - Use your Android phone as a microphone for your PC.
 - [Audio Share](https://github.com/mkckr0/audio-share) - Audio Share can share Windows/Linux computer's audio to Android phone over network, so your phone becomes the speaker of computer. ![open][open.svg]
+- [MicDrop](https://github.com/maskarauder/MicDrop) - Share Windows 11 audio with up to four phones over Wi-Fi, each with its own volume. Free desktop app and Android developer APK. Google Play and iPhone apps are one-time purchases. ![open][open.svg]
 - [WiFi Audio Streaming](https://www.marcomorosi.eu/wifi-audio-streaming/) - A desktop application for streaming audio over a local network. [![repo][repo.svg]](https://github.com/marcomorosi06/WiFiAudioStreaming-Desktop/)
 - [swyh-rs](https://github.com/dheijl/swyh-rs) - Stream What You Hear written in rust, inspired by SWYH. ![open][open.svg]
 - [VB-CABLE](https://vb-audio.com/Cable/) - VB-CABLE is a virtual audio device working as virtual audio cable.
