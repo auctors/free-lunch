@@ -1333,6 +1333,7 @@
 ### App Discovery Services
 
 - ❤️ [AlternativeTo](https://alternativeto.net/) - A website which lists alternatives to web-based software, desktop computer software, and mobile apps.
+- [Altworthy](https://altworthy.com/) - Find alternatives to Big Tech apps and compare who owns them, what they cost and which licences they use, with dated sources.
 - [Product Hunt](https://www.producthunt.com/) - A website that lets users share and discover new products.
 
 ### Privacy and Security Guides
