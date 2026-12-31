@@ -1921,6 +1921,7 @@ AngularJS-powered HTML5 Markdown editor. [![repo][repo.svg]](https://github.com/
 
 ### Video Converters
 
+- [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) - Windows desktop app that extracts 192 kbps MP3 audio from videos, with batch processing and an optional trim-before-extract editor. [![repo][repo.svg]](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) ![open][open.svg]
 - [Edconv](https://github.com/edneyosf/Edconv) - A user-friendly FFmpeg GUI.
 - ❤️ [FFmpeg](https://ffmpeg.org/) - A collection of libraries and tools to process multimedia content such as audio, video, subtitles and related metadata. [![repo][repo.svg]](https://git.ffmpeg.org/gitweb/ffmpeg.git) ![open][open.svg]
 - [Frame](https://www.framegui.app/) - A native media conversion utility built in Rust. [![repo][repo.svg]](https://github.com/66HEX/frame)
