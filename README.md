@@ -436,6 +436,7 @@
 
 - [Cherry Studio](https://cherryai.com/) - Your AI workspace for models, agents, and productivity. [![repo][repo.svg]](https://github.com/CherryHQ/cherry-studio)
 - [Clara](https://claraverse.netlify.app/) - Your Fully Local AI Superstack — Not Just Another Chat UI. [![repo][repo.svg]](https://github.com/badboysm890/ClaraVerse)
+- [CodeNomad](https://neuralnomadsai.org/) - Native Rust desktop, web, and mobile workspace for OpenCode V2 with multi-session orchestration, local/BYOK models, and HTTPS remote pairing. [![repo][repo.svg]](https://github.com/NeuralNomadsAI/CodeNomad)
 - [Jan](https://jan.ai/) - An open source alternative to ChatGPT that runs 100% offline on your computer. [![repo][repo.svg]](https://github.com/janhq/jan) [![store][store.svg]](https://apps.microsoft.com/detail/xpdcnfn5cpzlqb) ![open][open.svg]
 - [KoboldCpp](https://koboldcpp.net/) - An easy-to-use AI text-generation software for GGML and GGUF models, inspired by the original KoboldAI. [![repo][repo.svg]](https://github.com/LostRuins/koboldcpp) ![open][open.svg]
 - [Lemonade](https://lemonade-server.ai/) - Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. [![repo][repo.svg]](https://github.com/lemonade-sdk/lemonade)
