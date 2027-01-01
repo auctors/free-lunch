@@ -833,6 +833,7 @@
 - [freeCodeCamp.org](https://www.freecodecamp.org/) - Learn to code for free with millions of other people around the world. [![repo][repo.svg]](https://github.com/freeCodeCamp/)
 - [The Odin Project](https://www.theodinproject.com/) - An open-source curriculum for learning full-stack web development. [![repo][repo.svg]](https://github.com/TheOdinProject)
 - [Reference](https://cheatsheets.zip/) - Cheat Sheets for Developers. [![repo][repo.svg]](https://github.com/Fechin/reference)
+- [Manuvar](https://manuvar.com) - Lets ChatGPT or Claude read, edit, build and test the code in project folders you choose on your own PC. Every change can be undone. Windows only, free during the beta. Closed source.
 
 ## Downloaders
 
