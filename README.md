@@ -1539,6 +1539,7 @@ A cross-platform password manager for people with extremely high demands on secu
 
 - [ProtonVPN](https://protonvpn.com/) - High-speed Swiss VPN that safeguards your privacy. [![repo][repo.svg]](https://github.com/ProtonVPN/win-app) ![open][open.svg]
 - [Windscribe](https://windscribe.com/) - Free VPN and Ad Blocker. [![repo][repo.svg]](https://github.com/Windscribe/Desktop-App) ![open][open.svg]
+- [Proxy Workbench](https://proxyworkbench.com/) - Free VPN and free proxies without an account; finds public servers and checks them on your PC. [![repo][repo.svg]](https://github.com/DavidVoitenko/proxy-workbench) ![open][open.svg]
 
 ### Others
 
